@@ -21,3 +21,7 @@ img/profile.jpg           export-ignore
 *.png  binary
 *.jpg  binary
 *.webp binary
+
+# Despliegue y documentación interna
+deploy/                   export-ignore
+docs/                     export-ignore

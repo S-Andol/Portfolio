@@ -75,6 +75,8 @@ const langs = ["es", "en", "it"];
   for (const m of html.matchAll(/data-gallery='([^']+)'/g)) for (const item of JSON.parse(m[1])) refs.add(item.src.replace(/^\.\//, ""));
   for (const m of html.matchAll(/srcset="([^"]+)"/g)) for (const part of m[1].split(",")) refs.add(part.trim().split(/\s+/)[0].replace(/^\.\//, ""));
   for (const l of langs) refs.add(`cv-${l}.pdf`);
+  const css = readFileSync(join(root, "css", "styles.css"), "utf8");
+  for (const m of css.matchAll(/url\("?\.\.\/([^")]+)"?\)/g)) refs.add(m[1]);
   const problems = [...refs].filter((f) => !existsSync(join(root, f))).map((f) => `no existe: ${f}`);
   check(`Archivos locales referenciados (${refs.size}) presentes`, problems);
 }
