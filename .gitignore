@@ -9,3 +9,6 @@ Desktop.ini
 # Editores
 .vscode/
 .idea/
+
+# Informes privados (hallazgos de seguridad, CV con teléfono): nunca al repo público
+informes/

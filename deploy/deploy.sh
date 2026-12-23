@@ -46,6 +46,11 @@ ALLOWED_TOP='^(index\.html|404\.html|robots\.txt|sitemap\.xml|cv-(es|en|it)\.pdf
 bad_top="$(find "$TMP" -mindepth 1 -maxdepth 1 -printf '%f\n' | grep -Ev "$ALLOWED_TOP" || true)"
 [ -z "$bad_top" ] || die "elementos no autorizados en la raíz: $(echo "$bad_top" | tr '\n' ' ')"
 
+# Solo archivos y carpetas comunes: un symlink commiteado en el repositorio
+# podría apuntar a archivos del servidor (p. ej. el .git de $REPO).
+special="$(find "$TMP" -mindepth 1 ! -type f ! -type d -print || true)"
+[ -z "$special" ] || die "symlinks o archivos especiales en la release: $special"
+
 hidden="$(find "$TMP" -mindepth 1 -name '.*' -print || true)"
 [ -z "$hidden" ] || die "archivos ocultos en la release: $hidden"
 
