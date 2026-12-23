@@ -2,6 +2,8 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta http-equiv="Cache-Control" content="no-cache, must-revalidate" />
   <title>Sergio Andolcetti | Desarrollo de software, datos y operaciones</title>
@@ -36,7 +38,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="./css/styles.css?v=20" />
+  <link rel="stylesheet" href="./css/styles.css?v=21" />
 
   <script type="application/ld+json">
   {
@@ -45,7 +47,7 @@
     "name": "Sergio Nicolás Andolcetti",
     "alternateName": "Sergio Andolcetti",
     "url": "https://andol.dev/",
-    "image": "https://andol.dev/img/profile.jpg",
+    "image": "https://andol.dev/img/profile.webp",
     "email": "mailto:sergio.andol@gmail.com",
     "jobTitle": "Software Developer, Data & Automation, Operations",
     "address": { "@type": "PostalAddress", "addressLocality": "Buenos Aires", "addressCountry": "AR" },
@@ -123,7 +125,7 @@
     </div>
 
     <figure class="hero-photo">
-      <img src="./img/profile.webp" width="640" height="640" alt="Retrato de Sergio Andolcetti" data-i18n-alt="hero_photo_alt" fetchpriority="high" />
+      <img src="./img/profile.webp" srcset="./img/profile-320.webp 320w, ./img/profile.webp 640w" sizes="(max-width: 720px) 190px, 280px" width="640" height="640" alt="Retrato de Sergio Andolcetti" data-i18n-alt="hero_photo_alt" fetchpriority="high" />
       <figcaption data-i18n="hero_location">Buenos Aires, Argentina</figcaption>
     </figure>
   </div>
@@ -154,8 +156,8 @@
           <div class="lane-track">
             <span class="bar bar-scm">
               <span class="seg" style="--w:2.25" data-i18n="seg_scm_lead">Responsable</span>
-              <span class="seg" style="--w:2.08" data-i18n="seg_scm_admin">Administrativo</span>
-              <span class="seg" style="--w:1.92">Master Planner</span>
+              <span class="seg" style="--w:2" data-i18n="seg_scm_admin">Administrativo</span>
+              <span class="seg" style="--w:2">Master Planner</span>
             </span>
           </div>
         </li>
@@ -204,33 +206,34 @@
       <!-- IRIS -->
       <article class="case" data-cat="web data" aria-labelledby="case-iris">
         <div class="case-media">
-          <div class="flow" role="img" aria-label="Diagrama de IRIS: PubMed y Europe PMC, deduplicación, resumen y biblioteca" data-i18n-aria="iris_alt">
-            <div class="flow-row"><span class="node node-src">PubMed</span><span class="node node-src">Europe PMC</span></div>
+          <div class="flow" role="img" aria-label="Diagrama de IRIS: fuentes científicas públicas, unificación, resumen y biblioteca" data-i18n-aria="iris_alt">
+            <div class="flow-row"><span class="node node-src" data-i18n="flow_iris_src">Bases científicas públicas</span></div>
             <span class="flow-arrow" aria-hidden="true"></span>
-            <div class="flow-row"><span class="node node-key" data-i18n="flow_iris_merge">Unifica y deduplica</span></div>
+            <div class="flow-row"><span class="node node-key" data-i18n="flow_iris_merge">Unifica y elimina duplicados</span></div>
             <span class="flow-arrow" aria-hidden="true"></span>
-            <div class="flow-row"><span class="node" data-i18n="flow_iris_summary">Resumen extractivo, sin IA</span><span class="node" data-i18n="flow_iris_translate">Traducción opcional</span></div>
+            <div class="flow-row"><span class="node" data-i18n="flow_iris_summary">Resumen para lectura rápida</span></div>
             <span class="flow-arrow" aria-hidden="true"></span>
             <div class="flow-row"><span class="node node-out" data-i18n="flow_iris_library">Biblioteca con estados y notas</span></div>
+            <p class="flow-note" data-i18n="flow_iris_note">Enfoque inicial: literatura médica y oftalmología.</p>
           </div>
         </div>
         <div class="case-body">
           <header class="case-head">
-            <p class="case-kind" data-i18n="kind_webapp">Aplicación web</p>
+            <p class="case-kind" data-i18n="kind_docplatform">Plataforma documental científica</p>
             <h3 id="case-iris">IRIS</h3>
-            <p class="badge badge-wip" data-i18n="iris_status">En desarrollo, de uso privado</p>
+            <p class="badge badge-wip" data-i18n="iris_status">En desarrollo</p>
           </header>
-          <p class="case-summary" data-i18n="iris_summary">Asistente de lectura científica para mantenerse al día en oftalmología.</p>
+          <p class="case-summary" data-i18n="iris_summary">Plataforma para buscar, ordenar y seguir publicaciones científicas, empezando por la literatura médica.</p>
           <dl class="case-facts">
             <dt data-i18n="fact_problem">Problema</dt>
-            <dd data-i18n="iris_problem">Seguir la literatura de una especialidad médica implica buscar a mano en varias bases, ver el mismo trabajo repetido y perder lo que se quería leer.</dd>
+            <dd data-i18n="iris_problem">Mantenerse al día con la literatura de una especialidad implica buscar a mano en varias fuentes, encontrar el mismo trabajo repetido y perder lo que se quería leer.</dd>
             <dt data-i18n="fact_solution">Solución</dt>
-            <dd data-i18n="iris_solution">Consulta PubMed y Europe PMC, unifica y deduplica los resultados y arma un resumen extractivo de cada publicación, sin IA: solo reordena lo que dice la fuente. Ofrece traducción opcional, un feed por temas y una biblioteca con estados y notas. El acceso es privado, por invitación y con enlace mágico por email.</dd>
+            <dd data-i18n="iris_solution">Reúne en un solo lugar resultados de bases científicas públicas, unifica los duplicados, muestra un resumen de cada publicación para decidir rápido qué leer y guarda una biblioteca personal con estados y notas. El enfoque inicial es la oftalmología, con la idea de ampliarlo a otras áreas.</dd>
             <dt data-i18n="fact_state">Estado</dt>
-            <dd data-i18n="iris_state">Versión 1.0.2 en uso privado, con 625 tests automatizados (unitarios, de integración, de base de datos y end-to-end).</dd>
+            <dd data-i18n="iris_state">En desarrollo, con acceso privado por invitación. Cuenta con tests automatizados unitarios, de integración y end-to-end.</dd>
           </dl>
           <ul class="stack" data-i18n-aria="stack_label" aria-label="Tecnologías">
-            <li>Next.js</li><li>TypeScript</li><li>PostgreSQL</li><li>Prisma</li><li>Tailwind CSS</li><li>Zod</li><li>Better Auth</li><li>Vitest</li><li>Playwright</li>
+            <li>Next.js</li><li>TypeScript</li><li>PostgreSQL</li><li>Prisma</li><li>Tailwind CSS</li><li>Vitest</li><li>Playwright</li>
           </ul>
           <p class="case-note" data-i18n="repo_private">Repositorio privado.</p>
         </div>
@@ -240,7 +243,7 @@
       <article class="case" data-cat="iot data" aria-labelledby="case-mt">
         <div class="case-media">
           <button type="button" class="media-open" data-gallery='[{"src":"./img/microtrack-panel.webp","t":"gal_mt1_t","s":"gal_mt1_s"}]' data-i18n-aria="mt_gallery" aria-label="Ampliar captura del panel de MICRO TRACK UADE">
-            <img src="./img/microtrack-panel.webp" width="1440" height="900" loading="lazy" decoding="async" alt="Panel de MICRO TRACK UADE con datos de demostración" data-i18n-alt="mt_alt" />
+            <img src="./img/microtrack-panel.webp" srcset="./img/microtrack-panel-720.webp 720w, ./img/microtrack-panel.webp 1440w" sizes="(max-width: 900px) calc(100vw - 48px), 450px" width="1440" height="900" loading="lazy" decoding="async" alt="Panel de MICRO TRACK UADE con datos de demostración" data-i18n-alt="mt_alt" />
           </button>
         </div>
         <div class="case-body">
@@ -255,8 +258,14 @@
             <dd data-i18n="mt_problem">Saber en qué zona del campus están Otto, Luigi y Nala, los gatos de UADE, con un dispositivo pequeño que pueda llevar un collar.</dd>
             <dt data-i18n="fact_solution">Solución</dt>
             <dd data-i18n="mt_solution">Una placa XIAO ESP32-C3 escanea las redes Wi-Fi cada 15 segundos y envía la intensidad de cada señal por MQTT. Un backend en Python guarda las lecturas y estima la habitación comparándolas con muestras de calibración (fingerprinting de RSSI). Un panel web muestra la ubicación sobre el plano, el historial y la exportación a CSV, con cuentas por rol.</dd>
-            <dt data-i18n="fact_state">Estado</dt>
-            <dd data-i18n="mt_state">Probado en una red doméstica con lecturas reales y simuladas. Faltan las pruebas en el campus, que requieren permiso de UADE, y validar batería, carcasa y consumo antes de usarlo como collar. Está previsto sumar GPS/GNSS como complemento en exteriores.</dd>
+            <dt data-i18n="fact_done">Implementado</dt>
+            <dd data-i18n="mt_done">Firmware que escanea Wi-Fi y publica por MQTT, backend con estimación por habitación y panel web con plano, historial, exportación a CSV, calibración y cuentas por rol. Incluye simulador y tests.</dd>
+            <dt data-i18n="fact_wip">En desarrollo</dt>
+            <dd data-i18n="mt_wip">Calibración y validación en una red doméstica, para medir la precisión por habitación y el tiempo de actualización.</dd>
+            <dt data-i18n="fact_planned">Previsto</dt>
+            <dd data-i18n="mt_planned">Pruebas en el campus, sujetas al permiso de UADE, y GPS/GNSS como complemento en exteriores. GPS/GNSS todavía no está implementado.</dd>
+            <dt data-i18n="fact_pending">Pruebas pendientes</dt>
+            <dd data-i18n="mt_pending">Precisión medida por habitación, autonomía de la batería, consumo y carcasa para el collar. Ninguna está validada todavía.</dd>
           </dl>
           <ul class="stack" data-i18n-aria="stack_label" aria-label="Tecnologías">
             <li>ESP32-C3</li><li>C++ (PlatformIO)</li><li>MQTT</li><li>Python</li><li>FastAPI</li><li>SQLite</li><li>Docker</li>
@@ -269,7 +278,7 @@
       <article class="case" data-cat="web" aria-labelledby="case-nexo">
         <div class="case-media">
           <button type="button" class="media-open" data-gallery='[{"src":"./img/nexo-home.webp","t":"gal_nexo1_t","s":"gal_nexo1_s"},{"src":"./img/nexo-profesionales.webp","t":"gal_nexo2_t","s":"gal_nexo2_s"}]' data-i18n-aria="nexo_gallery" aria-label="Ampliar capturas de NEXO Salud">
-            <img src="./img/nexo-home.webp" width="1440" height="900" loading="lazy" decoding="async" alt="Página de inicio de NEXO Salud" data-i18n-alt="nexo_alt" />
+            <img src="./img/nexo-home.webp" srcset="./img/nexo-home-720.webp 720w, ./img/nexo-home.webp 1440w" sizes="(max-width: 900px) calc(100vw - 48px), 450px" width="1440" height="900" loading="lazy" decoding="async" alt="Página de inicio de NEXO Salud" data-i18n-alt="nexo_alt" />
           </button>
         </div>
         <div class="case-body">
@@ -301,7 +310,7 @@
       <article class="case" data-cat="auto data" aria-labelledby="case-gen">
         <div class="case-media">
           <button type="button" class="media-open" data-gallery='[{"src":"./img/gen-main.webp","t":"gal_gen1_t","s":"gal_gen1_s"},{"src":"./img/gen-cv.webp","t":"gal_gen2_t","s":"gal_gen2_s"},{"src":"./img/gen-resultados.webp","t":"gal_gen3_t","s":"gal_gen3_s"}]' data-i18n-aria="gen_gallery" aria-label="Ampliar capturas de Agente Laboral Gen">
-            <img src="./img/gen-main.webp" width="1600" height="725" loading="lazy" decoding="async" alt="Pantalla principal de Agente Laboral Gen" data-i18n-alt="gen_alt" />
+            <img src="./img/gen-main.webp" srcset="./img/gen-main-800.webp 800w, ./img/gen-main.webp 1600w" sizes="(max-width: 900px) calc(100vw - 48px), 450px" width="1600" height="725" loading="lazy" decoding="async" alt="Pantalla principal de Agente Laboral Gen" data-i18n-alt="gen_alt" />
           </button>
         </div>
         <div class="case-body">
@@ -448,7 +457,7 @@
       </div>
       <ol class="roles">
         <li class="role">
-          <div class="role-head"><h4>Master Planner</h4><p class="role-dates" data-i18n="date_mp">Febrero 2024 – diciembre 2025</p></div>
+          <div class="role-head"><h4>Master Planner</h4><p class="role-dates" data-i18n="date_mp">Enero 2024 – diciembre 2025</p></div>
           <ul>
             <li data-i18n="mp_1">Planificación de demanda y abastecimiento para asegurar la disponibilidad de materiales y reducir el riesgo de quiebres de stock.</li>
             <li data-i18n="mp_2">Análisis de datos de demanda e inventario con información del ERP y Oracle, bases de datos y Excel, para respaldar decisiones operativas.</li>
@@ -457,7 +466,7 @@
           </ul>
         </li>
         <li class="role">
-          <div class="role-head"><h4 data-i18n="role_admin">Administrativo de Supply Chain</h4><p class="role-dates" data-i18n="date_admin">Enero 2022 – enero 2024</p></div>
+          <div class="role-head"><h4 data-i18n="role_admin">Administrativo de Supply Chain</h4><p class="role-dates" data-i18n="date_admin">Enero 2022 – diciembre 2023</p></div>
           <ul>
             <li data-i18n="adm_1">Seguimiento de órdenes de venta y entregas, con trazabilidad administrativa de punta a punta.</li>
             <li data-i18n="adm_2">Digitalización de procesos y control de calidad de datos en el ERP.</li>
@@ -604,6 +613,14 @@
             <a href="./Certificados/Desarrollo web - Coder House.png" target="_blank" rel="noopener noreferrer" data-i18n="cert_view">Ver certificado</a>
           </li>
         </ul>
+
+        <h3 class="col-title" data-i18n="extra_title">Formación complementaria</h3>
+        <ul class="certs certs-extra">
+          <li><div><span class="cert-name" data-i18n="extra_genai">Productividad con IA Generativa</span><span class="cert-meta" data-i18n="extra_genai_meta">Microsoft y LinkedIn, 2025</span></div></li>
+          <li><div><span class="cert-name" data-i18n="extra_speaking">Oratoria</span><span class="cert-meta" data-i18n="extra_uba_meta">Universidad de Buenos Aires, 2014</span></div></li>
+          <li><div><span class="cert-name" data-i18n="extra_leadership">Liderazgo</span><span class="cert-meta" data-i18n="extra_uba_meta">Universidad de Buenos Aires, 2014</span></div></li>
+        </ul>
+        <p class="certs-note" data-i18n="extra_note">Cursos sin certificado publicado en este sitio.</p>
       </div>
     </div>
   </div>
@@ -646,7 +663,7 @@
   <div class="lb-content"></div>
 </dialog>
 
-<script src="./js/i18n.js?v=20"></script>
-<script src="./js/main.js?v=20"></script>
+<script src="./js/i18n.js?v=21" defer></script>
+<script src="./js/main.js?v=21" defer></script>
 </body>
 </html>

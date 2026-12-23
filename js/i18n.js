@@ -65,7 +65,6 @@
       repo_private: "Repositorio privado.",
       repo_private_demo: "Repositorio privado. La captura muestra el panel con datos de demostración.",
 
-      kind_webapp: "Aplicación web",
       kind_iot: "IoT y hardware",
       kind_fullstack: "Aplicación web full-stack",
       kind_local_python: "Aplicación local en Python",
@@ -82,12 +81,12 @@
       btn_docs: "Ver documentación",
       btn_site: "Ver sitio",
 
-      iris_alt: "Diagrama de IRIS: PubMed y Europe PMC, deduplicación, resumen y biblioteca",
-      iris_status: "En desarrollo, de uso privado",
-      iris_summary: "Asistente de lectura científica para mantenerse al día en oftalmología.",
-      iris_problem: "Seguir la literatura de una especialidad médica implica buscar a mano en varias bases, ver el mismo trabajo repetido y perder lo que se quería leer.",
-      iris_solution: "Consulta PubMed y Europe PMC, unifica y deduplica los resultados y arma un resumen extractivo de cada publicación, sin IA: solo reordena lo que dice la fuente. Ofrece traducción opcional, un feed por temas y una biblioteca con estados y notas. El acceso es privado, por invitación y con enlace mágico por email.",
-      iris_state: "Versión 1.0.2 en uso privado, con 625 tests automatizados (unitarios, de integración, de base de datos y end-to-end).",
+      iris_alt: "Diagrama de IRIS: fuentes científicas públicas, unificación, resumen y biblioteca",
+      iris_status: "En desarrollo",
+      iris_summary: "Plataforma para buscar, ordenar y seguir publicaciones científicas, empezando por la literatura médica.",
+      iris_problem: "Mantenerse al día con la literatura de una especialidad implica buscar a mano en varias fuentes, encontrar el mismo trabajo repetido y perder lo que se quería leer.",
+      iris_solution: "Reúne en un solo lugar resultados de bases científicas públicas, unifica los duplicados, muestra un resumen de cada publicación para decidir rápido qué leer y guarda una biblioteca personal con estados y notas. El enfoque inicial es la oftalmología, con la idea de ampliarlo a otras áreas.",
+      iris_state: "En desarrollo, con acceso privado por invitación. Cuenta con tests automatizados unitarios, de integración y end-to-end.",
 
       mt_gallery: "Ampliar captura del panel de MICRO TRACK UADE",
       mt_alt: "Panel de MICRO TRACK UADE con datos de demostración",
@@ -95,7 +94,6 @@
       mt_summary: "Localización por habitación de los gatos del campus de UADE, con Wi-Fi y ESP32.",
       mt_problem: "Saber en qué zona del campus están Otto, Luigi y Nala, los gatos de UADE, con un dispositivo pequeño que pueda llevar un collar.",
       mt_solution: "Una placa XIAO ESP32-C3 escanea las redes Wi-Fi cada 15 segundos y envía la intensidad de cada señal por MQTT. Un backend en Python guarda las lecturas y estima la habitación comparándolas con muestras de calibración (fingerprinting de RSSI). Un panel web muestra la ubicación sobre el plano, el historial y la exportación a CSV, con cuentas por rol.",
-      mt_state: "Probado en una red doméstica con lecturas reales y simuladas. Faltan las pruebas en el campus, que requieren permiso de UADE, y validar batería, carcasa y consumo antes de usarlo como collar. Está previsto sumar GPS/GNSS como complemento en exteriores.",
 
       nexo_gallery: "Ampliar capturas de NEXO Salud",
       nexo_alt: "Página de inicio de NEXO Salud",
@@ -133,13 +131,13 @@
 
       exp_title: "Experiencia",
       org_galileo_meta: "Supply Chain, de 2019 a 2025",
-      date_mp: "Febrero 2024 – diciembre 2025",
+      date_mp: "Enero 2024 – diciembre 2025",
       mp_1: "Planificación de demanda y abastecimiento para asegurar la disponibilidad de materiales y reducir el riesgo de quiebres de stock.",
       mp_2: "Análisis de datos de demanda e inventario con información del ERP y Oracle, bases de datos y Excel, para respaldar decisiones operativas.",
       mp_3: "Automatización de reportes e indicadores con SQL y macros, que redujo errores y mejoró la consistencia de la información.",
       mp_4: "Coordinación con compras, logística y operaciones para el seguimiento de desvíos y del cumplimiento.",
       role_admin: "Administrativo de Supply Chain",
-      date_admin: "Enero 2022 – enero 2024",
+      date_admin: "Enero 2022 – diciembre 2023",
       adm_1: "Seguimiento de órdenes de venta y entregas, con trazabilidad administrativa de punta a punta.",
       adm_2: "Digitalización de procesos y control de calidad de datos en el ERP.",
       adm_3: "Reportes operativos y macros que dieron visibilidad al estado de pedidos, inventarios y abastecimiento.",
@@ -232,9 +230,8 @@
       gal_todos_s: "Vista con categorías, decisión sugerida y datos del aviso.",
       gal_dash_t: "Dashboard de órdenes de venta",
       gal_dash_s: "Órdenes, clientes y métodos de envío en Power BI.",
-      flow_iris_merge: "Unifica y deduplica",
-      flow_iris_summary: "Resumen extractivo, sin IA",
-      flow_iris_translate: "Traducción opcional",
+      flow_iris_merge: "Unifica y elimina duplicados",
+      flow_iris_summary: "Resumen para lectura rápida",
       flow_iris_library: "Biblioteca con estados y notas",
       flow_meta_in: "Foto o carpeta",
       flow_meta_inspect: "Metadatos y GPS",
@@ -249,7 +246,25 @@
       gal_terapia_t: "Terapia Animal",
       gal_terapia_s: "Página de inicio del sitio.",
       gal_eureka_t: "Eureka",
-      gal_eureka_s: "Página de inicio de la plataforma."
+      gal_eureka_s: "Página de inicio de la plataforma.",
+      extra_note: "Cursos sin certificado publicado en este sitio.",
+      extra_uba_meta: "Universidad de Buenos Aires, 2014",
+      extra_leadership: "Liderazgo",
+      extra_speaking: "Oratoria",
+      extra_genai_meta: "Microsoft y LinkedIn, 2025",
+      extra_genai: "Productividad con IA Generativa",
+      extra_title: "Formación complementaria",
+      mt_pending: "Precisión medida por habitación, autonomía de la batería, consumo y carcasa para el collar. Ninguna está validada todavía.",
+      mt_planned: "Pruebas en el campus, sujetas al permiso de UADE, y GPS/GNSS como complemento en exteriores. GPS/GNSS todavía no está implementado.",
+      mt_wip: "Calibración y validación en una red doméstica, para medir la precisión por habitación y el tiempo de actualización.",
+      mt_done: "Firmware que escanea Wi-Fi y publica por MQTT, backend con estimación por habitación y panel web con plano, historial, exportación a CSV, calibración y cuentas por rol. Incluye simulador y tests.",
+      fact_pending: "Pruebas pendientes",
+      fact_planned: "Previsto",
+      fact_wip: "En desarrollo",
+      fact_done: "Implementado",
+      flow_iris_note: "Enfoque inicial: literatura médica y oftalmología.",
+      flow_iris_src: "Bases científicas públicas",
+      kind_docplatform: "Plataforma documental científica"
     },
 
     en: {
@@ -309,7 +324,6 @@
       repo_private: "Private repository.",
       repo_private_demo: "Private repository. The screenshot shows the dashboard with demo data.",
 
-      kind_webapp: "Web application",
       kind_iot: "IoT and hardware",
       kind_fullstack: "Full-stack web application",
       kind_local_python: "Local Python application",
@@ -326,12 +340,12 @@
       btn_docs: "View documentation",
       btn_site: "View site",
 
-      iris_alt: "IRIS diagram: PubMed and Europe PMC, deduplication, summary and library",
-      iris_status: "In development, private use",
-      iris_summary: "A scientific reading companion for keeping up with ophthalmology.",
-      iris_problem: "Following the literature of a medical specialty means searching several databases by hand, seeing the same paper more than once and losing what you meant to read.",
-      iris_solution: "It queries PubMed and Europe PMC, merges and deduplicates the results and builds an extractive summary of each paper without AI: it only reorders what the source says. It offers optional translation, a topic feed and a library with reading states and notes. Access is private, by invitation, with an email magic link.",
-      iris_state: "Version 1.0.2 in private use, with 625 automated tests (unit, integration, database and end-to-end).",
+      iris_alt: "IRIS diagram: public scientific sources, merging, summary and library",
+      iris_status: "In development",
+      iris_summary: "A platform to search, organize and follow scientific publications, starting with medical literature.",
+      iris_problem: "Keeping up with a specialty's literature means searching several sources by hand, finding the same paper more than once and losing what you meant to read.",
+      iris_solution: "It brings results from public scientific databases into one place, merges duplicates, shows a summary of each paper to quickly decide what to read and keeps a personal library with reading states and notes. The initial focus is ophthalmology, with the idea of extending it to other fields.",
+      iris_state: "In development, with private, invitation-only access. It has automated unit, integration and end-to-end tests.",
 
       mt_gallery: "Enlarge the MICRO TRACK UADE dashboard screenshot",
       mt_alt: "MICRO TRACK UADE dashboard with demo data",
@@ -339,7 +353,6 @@
       mt_summary: "Room-level location of the UADE campus cats, using Wi-Fi and an ESP32.",
       mt_problem: "Knowing which area of the campus Otto, Luigi and Nala, the UADE cats, are in, with a small device that can fit on a collar.",
       mt_solution: "A XIAO ESP32-C3 board scans Wi-Fi networks every 15 seconds and sends the strength of each signal over MQTT. A Python backend stores the readings and estimates the room by comparing them with calibration samples (RSSI fingerprinting). A web dashboard shows the location on the floor plan, the history and CSV export, with role-based accounts.",
-      mt_state: "Tested on a home network with real and simulated readings. Still pending: campus tests, which need UADE's permission, and validating battery, enclosure and power use before it can be worn as a collar. GPS/GNSS is planned as an outdoor complement.",
 
       nexo_gallery: "Enlarge NEXO Salud screenshots",
       nexo_alt: "NEXO Salud home page",
@@ -377,13 +390,13 @@
 
       exp_title: "Experience",
       org_galileo_meta: "Supply Chain, 2019 to 2025",
-      date_mp: "February 2024 – December 2025",
+      date_mp: "January 2024 – December 2025",
       mp_1: "Demand and supply planning to ensure material availability and reduce the risk of stockouts.",
       mp_2: "Analysis of demand and inventory data from the ERP and Oracle, databases and Excel, to support operational decisions.",
       mp_3: "Automation of reports and KPIs with SQL and macros, which reduced errors and improved data consistency.",
       mp_4: "Coordination with purchasing, logistics and operations to track deviations and compliance.",
       role_admin: "Supply Chain Administrator",
-      date_admin: "January 2022 – January 2024",
+      date_admin: "January 2022 – December 2023",
       adm_1: "Tracking of sales orders and deliveries, with end-to-end administrative traceability.",
       adm_2: "Process digitalization and data quality control in the ERP.",
       adm_3: "Operational reports and macros that gave visibility into orders, inventory and supply.",
@@ -476,9 +489,8 @@
       gal_todos_s: "View with categories, suggested decision and posting details.",
       gal_dash_t: "Sales orders dashboard",
       gal_dash_s: "Orders, customers and shipping methods in Power BI.",
-      flow_iris_merge: "Merges and deduplicates",
-      flow_iris_summary: "Extractive summary, no AI",
-      flow_iris_translate: "Optional translation",
+      flow_iris_merge: "Merges and removes duplicates",
+      flow_iris_summary: "Summary for quick reading",
       flow_iris_library: "Library with reading states and notes",
       flow_meta_in: "Photo or folder",
       flow_meta_inspect: "Metadata and GPS",
@@ -493,7 +505,25 @@
       gal_terapia_t: "Terapia Animal",
       gal_terapia_s: "Website home page.",
       gal_eureka_t: "Eureka",
-      gal_eureka_s: "Platform home page."
+      gal_eureka_s: "Platform home page.",
+      extra_note: "Courses without a certificate published on this site.",
+      extra_uba_meta: "University of Buenos Aires, 2014",
+      extra_leadership: "Leadership",
+      extra_speaking: "Public speaking",
+      extra_genai_meta: "Microsoft and LinkedIn, 2025",
+      extra_genai: "Generative AI Productivity",
+      extra_title: "Additional training",
+      mt_pending: "Measured per-room accuracy, battery life, power consumption and an enclosure for the collar. None of them has been validated yet.",
+      mt_planned: "Campus tests, subject to UADE's permission, and GPS/GNSS as an outdoor complement. GPS/GNSS is not implemented yet.",
+      mt_wip: "Calibration and validation on a home network, to measure per-room accuracy and update time.",
+      mt_done: "Firmware that scans Wi-Fi and publishes over MQTT, a backend with room-level estimation and a web dashboard with floor plan, history, CSV export, calibration and role-based accounts. Includes a simulator and tests.",
+      fact_pending: "Pending tests",
+      fact_planned: "Planned",
+      fact_wip: "In progress",
+      fact_done: "Implemented",
+      flow_iris_note: "Initial focus: medical literature and ophthalmology.",
+      flow_iris_src: "Public scientific databases",
+      kind_docplatform: "Scientific literature platform"
     },
 
     it: {
@@ -553,7 +583,6 @@
       repo_private: "Repository privato.",
       repo_private_demo: "Repository privato. Lo screenshot mostra il pannello con dati dimostrativi.",
 
-      kind_webapp: "Applicazione web",
       kind_iot: "IoT e hardware",
       kind_fullstack: "Applicazione web full-stack",
       kind_local_python: "Applicazione locale in Python",
@@ -570,12 +599,12 @@
       btn_docs: "Vedi la documentazione",
       btn_site: "Vedi il sito",
 
-      iris_alt: "Diagramma di IRIS: PubMed ed Europe PMC, deduplicazione, riassunto e biblioteca",
-      iris_status: "In sviluppo, uso privato",
-      iris_summary: "Un assistente di lettura scientifica per restare aggiornati in oftalmologia.",
-      iris_problem: "Seguire la letteratura di una specialità medica significa cercare a mano in più banche dati, vedere lo stesso lavoro ripetuto e perdere ciò che si voleva leggere.",
-      iris_solution: "Interroga PubMed ed Europe PMC, unisce e deduplica i risultati e crea un riassunto estrattivo di ogni pubblicazione, senza IA: riordina soltanto ciò che dice la fonte. Offre una traduzione opzionale, un feed per argomenti e una biblioteca con stati e note. L'accesso è privato, su invito, con un link magico via email.",
-      iris_state: "Versione 1.0.2 in uso privato, con 625 test automatici (unitari, di integrazione, di database ed end-to-end).",
+      iris_alt: "Diagramma di IRIS: fonti scientifiche pubbliche, unificazione, riassunto e biblioteca",
+      iris_status: "In sviluppo",
+      iris_summary: "Una piattaforma per cercare, ordinare e seguire pubblicazioni scientifiche, a partire dalla letteratura medica.",
+      iris_problem: "Restare aggiornati sulla letteratura di una specialità significa cercare a mano in più fonti, trovare lo stesso lavoro ripetuto e perdere ciò che si voleva leggere.",
+      iris_solution: "Riunisce in un unico posto i risultati di banche dati scientifiche pubbliche, unifica i duplicati, mostra un riassunto di ogni pubblicazione per decidere in fretta cosa leggere e conserva una biblioteca personale con stati e note. Il focus iniziale è l'oftalmologia, con l'idea di estenderlo ad altre aree.",
+      iris_state: "In sviluppo, con accesso privato su invito. Dispone di test automatici unitari, di integrazione ed end-to-end.",
 
       mt_gallery: "Ingrandisci lo screenshot del pannello di MICRO TRACK UADE",
       mt_alt: "Pannello di MICRO TRACK UADE con dati dimostrativi",
@@ -583,7 +612,6 @@
       mt_summary: "Localizzazione per stanza dei gatti del campus UADE, con Wi-Fi ed ESP32.",
       mt_problem: "Sapere in quale zona del campus si trovano Otto, Luigi e Nala, i gatti della UADE, con un dispositivo piccolo da portare su un collare.",
       mt_solution: "Una scheda XIAO ESP32-C3 scansiona le reti Wi-Fi ogni 15 secondi e invia l'intensità di ogni segnale via MQTT. Un backend in Python salva le letture e stima la stanza confrontandole con campioni di calibrazione (fingerprinting RSSI). Un pannello web mostra la posizione sulla planimetria, lo storico e l'esportazione in CSV, con account per ruolo.",
-      mt_state: "Testato su una rete domestica con letture reali e simulate. Mancano i test nel campus, che richiedono il permesso della UADE, e la verifica di batteria, involucro e consumi prima di usarlo come collare. È previsto aggiungere GPS/GNSS come complemento all'aperto.",
 
       nexo_gallery: "Ingrandisci gli screenshot di NEXO Salud",
       nexo_alt: "Pagina iniziale di NEXO Salud",
@@ -621,13 +649,13 @@
 
       exp_title: "Esperienza",
       org_galileo_meta: "Supply Chain, dal 2019 al 2025",
-      date_mp: "Febbraio 2024 – dicembre 2025",
+      date_mp: "Gennaio 2024 – dicembre 2025",
       mp_1: "Pianificazione della domanda e dell'approvvigionamento per garantire la disponibilità dei materiali e ridurre il rischio di rotture di stock.",
       mp_2: "Analisi dei dati di domanda e inventario con informazioni dall'ERP e da Oracle, database ed Excel, a supporto delle decisioni operative.",
       mp_3: "Automazione di report e indicatori con SQL e macro, che ha ridotto gli errori e migliorato la coerenza delle informazioni.",
       mp_4: "Coordinamento con acquisti, logistica e operations per il monitoraggio di scostamenti e conformità.",
       role_admin: "Amministrativo Supply Chain",
-      date_admin: "Gennaio 2022 – gennaio 2024",
+      date_admin: "Gennaio 2022 – dicembre 2023",
       adm_1: "Monitoraggio di ordini di vendita e consegne, con tracciabilità amministrativa end-to-end.",
       adm_2: "Digitalizzazione dei processi e controllo della qualità dei dati nell'ERP.",
       adm_3: "Report operativi e macro che hanno dato visibilità allo stato di ordini, inventario e approvvigionamento.",
@@ -720,9 +748,8 @@
       gal_todos_s: "Vista con categorie, decisione suggerita e dati dell'annuncio.",
       gal_dash_t: "Dashboard degli ordini di vendita",
       gal_dash_s: "Ordini, clienti e metodi di spedizione in Power BI.",
-      flow_iris_merge: "Unisce e deduplica",
-      flow_iris_summary: "Riassunto estrattivo, senza IA",
-      flow_iris_translate: "Traduzione opzionale",
+      flow_iris_merge: "Unisce ed elimina i duplicati",
+      flow_iris_summary: "Riassunto per una lettura rapida",
       flow_iris_library: "Biblioteca con stati e note",
       flow_meta_in: "Foto o cartella",
       flow_meta_inspect: "Metadati e GPS",
@@ -737,7 +764,25 @@
       gal_terapia_t: "Terapia Animal",
       gal_terapia_s: "Pagina iniziale del sito.",
       gal_eureka_t: "Eureka",
-      gal_eureka_s: "Pagina iniziale della piattaforma."
+      gal_eureka_s: "Pagina iniziale della piattaforma.",
+      extra_note: "Corsi senza certificato pubblicato su questo sito.",
+      extra_uba_meta: "Università di Buenos Aires, 2014",
+      extra_leadership: "Leadership",
+      extra_speaking: "Public speaking",
+      extra_genai_meta: "Microsoft e LinkedIn, 2025",
+      extra_genai: "Produttività con l'IA generativa",
+      extra_title: "Formazione complementare",
+      mt_pending: "Precisione misurata per stanza, autonomia della batteria, consumi e involucro per il collare. Nessuno è stato ancora validato.",
+      mt_planned: "Test nel campus, soggetti al permesso della UADE, e GPS/GNSS come complemento all'aperto. Il GPS/GNSS non è ancora implementato.",
+      mt_wip: "Calibrazione e validazione su una rete domestica, per misurare la precisione per stanza e il tempo di aggiornamento.",
+      mt_done: "Firmware che scansiona il Wi-Fi e pubblica via MQTT, backend con stima per stanza e pannello web con planimetria, storico, esportazione in CSV, calibrazione e account per ruolo. Include un simulatore e test.",
+      fact_pending: "Test in sospeso",
+      fact_planned: "Previsto",
+      fact_wip: "In sviluppo",
+      fact_done: "Implementato",
+      flow_iris_note: "Focus iniziale: letteratura medica e oftalmologia.",
+      flow_iris_src: "Banche dati scientifiche pubbliche",
+      kind_docplatform: "Piattaforma di documentazione scientifica"
     }
   };
 
@@ -801,15 +846,16 @@
 
     document.querySelectorAll("[data-i18n]").forEach(function (el) {
       const value = t(el.getAttribute("data-i18n"));
-      if (value) el.textContent = value;
+      // Solo escribir si cambia: evita recalcular estilos al cargar en español.
+      if (value && el.textContent !== value) el.textContent = value;
     });
     document.querySelectorAll("[data-i18n-aria]").forEach(function (el) {
       const value = t(el.getAttribute("data-i18n-aria"));
-      if (value) el.setAttribute("aria-label", value);
+      if (value && el.getAttribute("aria-label") !== value) el.setAttribute("aria-label", value);
     });
     document.querySelectorAll("[data-i18n-alt]").forEach(function (el) {
       const value = t(el.getAttribute("data-i18n-alt"));
-      if (value) el.setAttribute("alt", value);
+      if (value && el.getAttribute("alt") !== value) el.setAttribute("alt", value);
     });
 
     document.querySelectorAll(".lang button[data-lang]").forEach(function (btn) {

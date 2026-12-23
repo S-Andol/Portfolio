@@ -188,6 +188,12 @@ button { font: inherit; color: inherit; }
 /* --------------------------------------------------------------- sections */
 
 .section { padding: 96px 0; border-top: 1px solid var(--line-soft); scroll-margin-top: var(--head-h); }
+/* Las secciones fuera de pantalla no se maquetan hasta acercarse al viewport.
+   "auto" recuerda el alto real una vez visto, así el scroll no salta. */
+.projects, .experience, .skills, .education, .contact {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 1100px;
+}
 .section-head { max-width: 46rem; margin-bottom: 40px; }
 .section-head h2 {
   font-family: var(--font-cond);
@@ -440,6 +446,9 @@ button { font: inherit; color: inherit; }
   text-decoration: underline; text-underline-offset: 3px; text-decoration-color: rgba(143, 214, 170, 0.4);
 }
 .certs a:hover { text-decoration-color: currentColor; }
+.certs-extra { margin-bottom: 8px; }
+.certs-note { font-size: 13.5px; color: var(--muted); }
+.certs + .col-title { margin-top: 36px; }
 
 /* --------------------------------------------------------------- contact */
 

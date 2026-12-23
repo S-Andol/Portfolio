@@ -52,11 +52,28 @@ const langs = ["es", "en", "it"];
   check(`Claves usadas en el HTML (${used.size}) definidas en i18n.js`, problems);
 }
 
+/* 2b. el texto por defecto del HTML coincide con la traducción en español */
+{
+  const decode = (t) => t.replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&#39;/g, "'");
+  const problems = [];
+  for (const m of html.matchAll(/<([a-z0-9]+)\b[^>]*\sdata-i18n="([^"]+)"[^>]*>([^<]*)<\/\1>/g)) {
+    const [, , key, text] = m;
+    const def = decode(text).replace(/\s+/g, " ").trim();
+    if (key in T.es && def && def !== T.es[key]) problems.push(`${key}: HTML "${def.slice(0, 50)}" ≠ ES "${String(T.es[key]).slice(0, 50)}"`);
+  }
+  for (const m of html.matchAll(/\s(aria-label|alt)="([^"]*)"[^>]*?\sdata-i18n-(?:aria|alt)="([^"]+)"/g)) {
+    const [, , val, key] = m;
+    if (key in T.es && decode(val) !== T.es[key]) problems.push(`${key} (atributo): "${val.slice(0, 50)}" ≠ ES "${String(T.es[key]).slice(0, 50)}"`);
+  }
+  check("Texto por defecto del HTML sincronizado con ES", problems);
+}
+
 /* 3. archivos locales referenciados existen (incluye galerías y CV por idioma) */
 {
   const refs = new Set();
   for (const m of html.matchAll(/(?:src|href)="\.\/([^"#]+)"/g)) refs.add(decodeURI(m[1].split("?")[0]));
   for (const m of html.matchAll(/data-gallery='([^']+)'/g)) for (const item of JSON.parse(m[1])) refs.add(item.src.replace(/^\.\//, ""));
+  for (const m of html.matchAll(/srcset="([^"]+)"/g)) for (const part of m[1].split(",")) refs.add(part.trim().split(/\s+/)[0].replace(/^\.\//, ""));
   for (const l of langs) refs.add(`cv-${l}.pdf`);
   const problems = [...refs].filter((f) => !existsSync(join(root, f))).map((f) => `no existe: ${f}`);
   check(`Archivos locales referenciados (${refs.size}) presentes`, problems);
