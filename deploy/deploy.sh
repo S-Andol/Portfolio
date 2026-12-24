@@ -28,6 +28,10 @@ die() { printf '[deploy] ERROR: %s\n' "$*" >&2; exit 1; }
 [ -d "$REPO/.git" ] || die "no existe el repositorio $REPO"
 [ -d "$WEB/releases" ] || die "no existe $WEB/releases"
 
+# Un solo despliegue o rollback a la vez.
+exec 9>"$WEB/.deploy.lock"
+flock -n 9 || die "hay otro despliegue o rollback en curso"
+
 log "actualizando $REPO"
 git -C "$REPO" fetch --prune --tags origin
 COMMIT="$(git -C "$REPO" rev-parse --verify "${REF}^{commit}")"

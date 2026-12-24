@@ -11,6 +11,11 @@ WEB="${PORTFOLIO_WEB:-/var/www/portfolio}"
 LOCAL_URL="${PORTFOLIO_LOCAL_URL:-http://127.0.0.1:8080}"
 
 die() { printf '[rollback] ERROR: %s\n' "$*" >&2; exit 1; }
+[ "$(id -u)" -ne 0 ] || die "no ejecutar como root"
+
+# Un solo despliegue o rollback a la vez.
+exec 9>"$WEB/.deploy.lock"
+flock -n 9 || die "hay otro despliegue o rollback en curso"
 CUR="$(basename "$(readlink -f "$WEB/current")")"
 mapfile -t RELS < <(ls -1 "$WEB/releases" | grep -v '^\.' | sort)
 
