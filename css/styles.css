@@ -194,6 +194,7 @@ button { font: inherit; color: inherit; }
   letter-spacing: 0.005em;
 }
 .hero-lede { margin-top: 22px; max-width: 34em; font-size: 19px; line-height: 1.55; color: var(--text-2); }
+.hero-goal { margin-top: 14px; color: var(--text); }
 
 .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px; }
 
@@ -273,6 +274,7 @@ button { font: inherit; color: inherit; }
 .bar-scm { background: #6aa886; display: flex; overflow: hidden; }
 .bar-study { background: var(--cyan); }
 .bar-dev { background: var(--green); }
+.bar-venture { background: var(--amber); }
 .bar.open {
   /* la punta de flecha queda dentro del rango del gráfico */
   width: calc((var(--to) - var(--from)) / var(--g-span) * 100% - 8px);
@@ -307,6 +309,7 @@ button { font: inherit; color: inherit; }
 .gantt .lane:nth-child(2) .bar { transition-delay: 0.12s; }
 .gantt .lane:nth-child(3) .bar { transition-delay: 0.24s; }
 .gantt .lane:nth-child(4) .bar { transition-delay: 0.36s; }
+.gantt .lane:nth-child(5) .bar { transition-delay: 0.48s; }
 
 /* -------------------------------------------------------------- projects */
 
@@ -359,6 +362,9 @@ button { font: inherit; color: inherit; }
 .case-facts { display: grid; grid-template-columns: 8.5rem minmax(0, 1fr); gap: 10px 20px; margin: 22px 0 0; }
 .case-facts dt { font-size: 14px; font-weight: 600; color: var(--muted); padding-top: 2px; }
 .case-facts dd { margin: 0; color: var(--text-2); font-size: 16px; }
+.case-list { display: grid; gap: 6px; }
+.case-list li { position: relative; padding-left: 18px; }
+.case-list li::before { content: ""; position: absolute; left: 0; top: 0.72em; width: 6px; height: 1.5px; background: var(--muted); }
 
 .stack { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 22px; }
 .stack li {
@@ -405,6 +411,7 @@ button { font: inherit; color: inherit; }
 .org { display: grid; grid-template-columns: 17rem minmax(0, 1fr); gap: 40px; }
 .org-head h3 { font-family: var(--font-cond); font-weight: 600; font-size: 1.5rem; }
 .org-meta { margin-top: 6px; color: var(--muted); font-size: 15px; }
+.org + .org { margin-top: 56px; padding-top: 48px; border-top: 1px solid var(--line-soft); }
 
 .roles { position: relative; border-left: 1px solid var(--line); padding-left: 32px; }
 .role { position: relative; padding-bottom: 36px; }
@@ -442,6 +449,8 @@ button { font: inherit; color: inherit; }
 .earlier-roles { margin-top: 12px; }
 .earlier-roles li { display: flex; justify-content: space-between; gap: 16px; padding: 8px 0; border-top: 1px solid var(--line-soft); font-size: 15px; color: var(--text-2); }
 .earlier-roles .role-dates { white-space: nowrap; font-size: 14px; }
+.earlier-roles li.role-seq { justify-content: flex-start; }
+.role-seq .seq-n { color: var(--muted); font-variant-numeric: tabular-nums; min-width: 1.2em; }
 
 /* ---------------------------------------------------------------- skills */
 
@@ -454,7 +463,7 @@ button { font: inherit; color: inherit; }
 .lvl-k, .skill-list li[data-level="k"]::before { border: 2px solid var(--green); }
 .lvl-f, .skill-list li[data-level="f"]::before { border: 1.5px dashed var(--muted); }
 
-.skill-groups { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 32px; }
+.skill-groups { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px 32px; }
 .skill-group h3 { font-size: 16px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
 .skill-list { margin-top: 12px; display: grid; gap: 4px; }
 .skill-list li { display: flex; align-items: center; gap: 10px; font-size: 15.5px; color: var(--text-2); padding: 3px 0; }
@@ -494,6 +503,7 @@ button { font: inherit; color: inherit; }
 
 .contact { background: var(--bg-2); border-bottom: 1px solid var(--line-soft); }
 .contact-inner h2 { font-family: var(--font-cond); font-weight: 600; font-size: clamp(1.9rem, 3.4vw, 2.5rem); }
+.contact-loc { margin-top: 8px; color: var(--muted); font-size: 15px; }
 .contact-lede { margin-top: 12px; color: var(--text-2); font-size: 18px; max-width: 34em; }
 .contact-mail { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px; margin-top: 28px; }
 .mail-link {
@@ -586,6 +596,27 @@ button { font: inherit; color: inherit; }
   .node { font-size: 13px; }
 }
 
+/* -------------------------------------------- diagrama conceptual (AndolServer) */
+
+.srv-diagram { display: block; width: 100%; height: auto; }
+.srv-bg { fill: var(--surface); stroke: var(--line); }
+.srv-dot { fill: var(--line-soft); }
+.srv-links path { fill: none; stroke: var(--muted); stroke-width: 1; }
+.srv-node { fill: var(--bg); stroke: var(--line); }
+.srv-key { stroke: var(--muted); }
+.srv-src { stroke: rgba(116, 199, 216, 0.45); }
+.srv-out { stroke: rgba(143, 214, 170, 0.5); }
+.srv-warn { stroke: rgba(226, 184, 107, 0.45); }
+.srv-slot { fill: var(--surface); stroke: var(--line); }
+.srv-led { fill: var(--green); }
+.srv-text { fill: var(--text-2); font-family: var(--font-cond); font-size: 12.5px; text-anchor: middle; }
+.srv-small { font-size: 11.5px; }
+.srv-t-key { fill: var(--text); font-weight: 600; }
+.srv-t-src { fill: var(--cyan); }
+.srv-t-out { fill: var(--green); font-weight: 600; }
+.srv-t-warn { fill: var(--amber); }
+.srv-label { fill: var(--muted); font-family: var(--font-sans); font-size: 10.5px; text-anchor: middle; }
+
 /* ------------------------------------------------------------ responsive */
 
 @media (max-width: 1040px) {
@@ -660,3 +691,9 @@ button { font: inherit; color: inherit; }
 .notfound h1 { font-family: var(--font-cond); font-weight: 700; font-size: clamp(4rem, 12vw, 7rem); line-height: 1; }
 .notfound p { color: var(--text-2); font-size: 1.1rem; }
 .notfound a { color: var(--green); }
+
+/* Pantallas angostas: el estado del proyecto pasa debajo del título */
+@media (max-width: 480px) {
+  .case-head { grid-template-columns: minmax(0, 1fr); }
+  .case-head .badge { justify-self: start; margin-top: 4px; }
+}

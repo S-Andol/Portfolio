@@ -80,7 +80,10 @@
   function filterName(f) {
     const btn = filterBtns.find(function (b) { return b.getAttribute("data-filter") === f; });
     const label = btn ? btn.querySelector("[data-i18n]") : null;
-    return label ? label.textContent.trim().toLowerCase() : f;
+    if (!label) return f;
+    const text = label.textContent.trim();
+    // Siglas como "IoT" se conservan; el resto va en minúscula dentro de la frase.
+    return /^[A-Z][A-Za-z]*[A-Z]/.test(text) ? text : text.toLowerCase();
   }
 
   function renderResult() {
