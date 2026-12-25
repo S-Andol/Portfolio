@@ -2,56 +2,65 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta http-equiv="Cache-Control" content="no-cache, must-revalidate" />
-  <title>Sergio Andolcetti — Datos · Automatización · Desarrollo</title>
-
-  <meta name="description" content="Sergio Nicolás Andolcetti — perfil híbrido entre datos, automatización y desarrollo, con experiencia real en Supply Chain y procesos. Python, SQL, Power BI, TypeScript, Next.js y desarrollo web." />
-  <meta name="author" content="Sergio Nicolás Andolcetti" />
-  <meta name="keywords" content="Analista de Datos, Data Analyst, Power BI, SQL, Python, TypeScript, Next.js, Automatización, Supply Chain, Desarrollador Web, Sergio Andolcetti" />
-  <meta name="theme-color" content="#05080d" />
+  <title>Sergio Andolcetti | Desarrollo de software, IA aplicada y automatización</title>
+  <meta name="description" content="Sergio Andolcetti, Analista en Informática y estudiante de Ingeniería en Informática en UADE. Desarrollo de software, IA aplicada y automatización de procesos, con más de diez años de experiencia en operaciones, planificación y análisis de datos." />
+  <meta name="author" content="Sergio Andolcetti" />
+  <meta name="theme-color" content="#0e1417" />
+  <meta name="color-scheme" content="dark" />
   <link rel="canonical" href="https://andol.dev/" />
 
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://andol.dev/" />
   <meta property="og:site_name" content="andol.dev" />
   <meta property="og:locale" content="es_AR" />
-  <meta property="og:title" content="Sergio Andolcetti — Datos · Automatización · Desarrollo" />
-  <meta property="og:description" content="Perfil híbrido: análisis de datos, automatización y desarrollo de herramientas, con experiencia real en Supply Chain y procesos. Python · SQL · Power BI · TypeScript." />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="it_IT" />
+  <meta property="og:title" content="Sergio Andolcetti | Desarrollo de software, IA aplicada y automatización" />
+  <meta property="og:description" content="Desarrollo de software, IA aplicada y automatización de procesos, con más de diez años de experiencia en operaciones, planificación y análisis de datos." />
   <meta property="og:image" content="https://andol.dev/img/og-image.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Sergio Andolcetti, andol.dev" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Sergio Andolcetti — Datos · Automatización · Desarrollo" />
-  <meta name="twitter:description" content="Análisis de datos, automatización y desarrollo de herramientas, con experiencia real en Supply Chain y procesos." />
+  <meta name="twitter:title" content="Sergio Andolcetti | Desarrollo de software, IA aplicada y automatización" />
+  <meta name="twitter:description" content="Desarrollo de software, IA aplicada y automatización de procesos, con más de diez años de experiencia en operaciones, planificación y análisis de datos." />
   <meta name="twitter:image" content="https://andol.dev/img/og-image.png" />
 
   <link rel="icon" type="image/svg+xml" href="./img/favicon.svg?v=2" />
   <link rel="icon" type="image/png" sizes="32x32" href="./img/favicon.png?v=2" />
   <link rel="apple-touch-icon" href="./img/apple-touch-icon.png?v=2" />
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="preload" href="./fonts/IBMPlexSans-Regular-Latin1.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="./fonts/IBMPlexSansCondensed-Bold-Latin1.woff2" as="font" type="font/woff2" crossorigin />
 
-  <link rel="stylesheet" href="./css/styles.css?v=16" />
+  <link rel="stylesheet" href="./css/styles.css?v=24" />
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Sergio Nicolás Andolcetti",
+    "alternateName": "Sergio Andolcetti",
     "url": "https://andol.dev/",
-    "image": "https://andol.dev/img/profile.jpg",
-    "jobTitle": "Análisis de Datos · Automatización · Desarrollo Web",
-    "alumniOf": { "@type": "CollegeOrUniversity", "name": "UADE" },
+    "image": "https://andol.dev/img/profile.webp",
+    "email": "mailto:sergio.andol@gmail.com",
+    "jobTitle": "Analista en Informática",
     "address": { "@type": "PostalAddress", "addressLocality": "Buenos Aires", "addressCountry": "AR" },
-    "knowsLanguage": ["es", "en", "it"],
-    "knowsAbout": ["Python", "SQL", "Power BI", "Excel", "TypeScript", "Next.js", "PostgreSQL", "Web Scraping", "Supply Chain"],
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Universidad Argentina de la Empresa (UADE)" },
+    "hasCredential": { "@type": "EducationalOccupationalCredential", "name": "Analista en Informática", "credentialCategory": "degree", "recognizedBy": { "@type": "CollegeOrUniversity", "name": "Universidad Argentina de la Empresa (UADE)" } },
+    "knowsLanguage": [
+      { "@type": "Language", "name": "Español", "alternateName": "es" },
+      { "@type": "Language", "name": "English", "alternateName": "en" },
+      { "@type": "Language", "name": "Italiano", "alternateName": "it" }
+    ],
+    "knowsAbout": ["Software development", "Applied artificial intelligence", "Large language models", "Prompt engineering", "Process automation", "Linux system administration", "Docker", "Data analysis", "Business Intelligence", "Software testing", "IoT", "Supply Chain", "Demand planning"],
     "sameAs": [
-      "https://linkedin.com/in/sergio-andolcetti",
       "https://github.com/S-Andol",
-      "https://github.com/sergio-Andol"
+      "https://linkedin.com/in/sergio-andolcetti"
     ]
   }
   </script>
@@ -60,534 +69,727 @@
 
 <a class="skip-link" href="#main" data-i18n="skip_link">Saltar al contenido</a>
 
-<canvas id="matrix" aria-hidden="true"></canvas>
+<header class="site-head">
+  <div class="wrap head-row">
+    <a class="brand" href="#top" data-i18n-aria="brand_label" aria-label="andol.dev, inicio"><span class="brand-mark" aria-hidden="true">&gt;_</span><span class="brand-name">andol.dev</span></a>
 
-<header>
-  <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks">
-    <span></span><span></span><span></span>
-  </button>
+    <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="siteNav" data-i18n-aria="nav_open" aria-label="Abrir menú">
+      <span aria-hidden="true"></span><span aria-hidden="true"></span>
+    </button>
 
-  <a href="#home" class="brand">sergio<span class="muted">@portfolio</span>:~$</a>
+    <nav class="site-nav" id="siteNav" data-i18n-aria="nav_label" aria-label="Secciones">
+      <ul>
+        <li><a href="#projects" data-i18n="nav_projects">Proyectos</a></li>
+        <li><a href="#experience" data-i18n="nav_experience">Experiencia</a></li>
+        <li><a href="#skills" data-i18n="nav_skills">Competencias</a></li>
+        <li><a href="#education" data-i18n="nav_education">Formación</a></li>
+        <li><a href="#contact" data-i18n="nav_contact">Contacto</a></li>
+      </ul>
+    </nav>
 
-  <nav aria-label="Principal">
-    <ul id="navLinks">
-      <li><a href="#home" data-i18n="nav_home">Inicio</a></li>
-      <li><a href="#about" data-i18n="nav_about">Sobre Mí</a></li>
-      <li><a href="#skills" data-i18n="nav_skills">Habilidades</a></li>
-      <li><a href="#experience" data-i18n="nav_experience">Experiencia</a></li>
-      <li><a href="#projects" data-i18n="nav_projects">Proyectos</a></li>
-      <li><a href="#contact" data-i18n="nav_contact">Contacto</a></li>
-    </ul>
-  </nav>
-
-  <div class="lang-switch" role="group" aria-label="Idioma / Language">
-    <button data-lang="es" class="active" aria-label="Español" aria-pressed="true">ES</button>
-    <button data-lang="en" aria-label="English" aria-pressed="false">EN</button>
-    <button data-lang="it" aria-label="Italiano" aria-pressed="false">IT</button>
+    <div class="lang" role="group" data-i18n-aria="lang_label" aria-label="Idioma">
+      <button type="button" data-lang="es" aria-pressed="true" lang="es">ES</button>
+      <button type="button" data-lang="en" aria-pressed="false" lang="en">EN</button>
+      <button type="button" data-lang="it" aria-pressed="false" lang="it">IT</button>
+    </div>
   </div>
 </header>
 
 <main id="main">
 
-<!-- ===================== HERO ===================== -->
-<section id="home">
-  <div class="container hero-grid">
+<!-- ========================= PORTADA ========================= -->
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
     <div class="hero-text">
-      <div class="window">
-        <div class="win-bar">
-          <span class="dot"></span><span class="dot"></span><span class="dot"></span>
-          <span class="win-title">sergio@portfolio: ~</span>
-        </div>
-        <div class="win-body">
-          <p class="term-line"><span class="t-prompt">visitor@portfolio:~$</span> <span class="t-cmd t-type">whoami</span></p>
-          <h1 class="term-line t-resp"><span class="t-arrow">➜</span><span class="t-name t-type">Sergio Nicolás Andolcetti</span></h1>
+      <p class="status"><span class="status-dot" aria-hidden="true"></span><span data-i18n="hero_status">Disponible para nuevas oportunidades</span></p>
+      <h1 class="hero-name">Sergio Andolcetti</h1>
+      <p class="hero-role" data-i18n="hero_role">Desarrollo de software | IA aplicada | Automatización y datos</p>
+      <p class="hero-lede" data-i18n="hero_lede">Analista en Informática, Técnico Mecánico en Máquinas y Herramientas y estudiante de Ingeniería en Informática en UADE. Combino más de diez años de experiencia profesional en operaciones, planificación y análisis de datos con el desarrollo de software, la inteligencia artificial aplicada y la automatización de procesos.</p>
+      <p class="hero-lede hero-goal" data-i18n="hero_goal">Mi objetivo es transformar problemas reales en soluciones tecnológicas eficientes, escalables y funcionales.</p>
 
-          <p class="term-line"><span class="t-prompt">visitor@portfolio:~$</span> <span class="t-cmd t-type">role</span></p>
-          <p class="term-line t-resp"><span class="t-arrow">➜</span><span class="t-type" data-i18n="home_subtitle">Análisis de Datos · Automatización · Desarrollo Web</span></p>
-
-          <p class="term-line"><span class="t-prompt">visitor@portfolio:~$</span> <span class="t-cmd t-type">focus</span></p>
-          <p class="term-line t-resp"><span class="t-arrow">➜</span><span class="t-type" data-i18n="hero_focus">Transformo procesos operativos en datos, dashboards y herramientas.</span></p>
-
-          <p class="term-line"><span class="t-prompt">visitor@portfolio:~$</span> <span class="t-cmd t-type">status</span></p>
-          <p class="term-line t-resp"><span class="status-dot"></span><span class="t-ok t-type" data-i18n="hero_open">Open to work</span><span class="cursor" aria-hidden="true">_</span></p>
-        </div>
-        <div class="hero-actions">
-          <a id="cvDownload" href="./cv-es.pdf" download class="btn" data-i18n="home_cv">Descargar CV</a>
-          <a href="#projects" class="btn-outline" data-i18n="home_projects">./proyectos</a>
-          <a href="#contact" class="btn-outline" data-i18n="home_contact">./contacto</a>
-        </div>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#projects" data-i18n="hero_cta_projects">Ver proyectos</a>
+        <a class="btn" id="cvDownload" href="./cv-es.pdf" download="CV_Sergio_Andolcetti_ES.pdf">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14"/></svg>
+          <span data-i18n="hero_cta_cv">Descargar CV</span>
+        </a>
       </div>
+
+      <ul class="hero-links">
+        <li><a href="https://github.com/S-Andol" target="_blank" rel="noopener noreferrer">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>GitHub</a></li>
+        <li><a href="https://linkedin.com/in/sergio-andolcetti" target="_blank" rel="noopener noreferrer">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2zM4 2a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/></svg>LinkedIn</a></li>
+        <li><a href="mailto:sergio.andol@gmail.com">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg>sergio.andol@gmail.com</a></li>
+      </ul>
     </div>
 
-    <div class="hero-visual">
-      <div class="glitch-frame">
-        <div class="glitch-wrap">
-          <img src="./img/profile.webp" alt="Sergio Nicolás Andolcetti" class="glitch-img" width="640" height="640" fetchpriority="high" />
-          <span class="holo-tag">user.identity</span>
-        </div>
+    <figure class="hero-photo">
+      <img src="./img/profile.webp" srcset="./img/profile-320.webp 320w, ./img/profile.webp 640w" sizes="(max-width: 720px) 190px, 280px" width="640" height="640" alt="Retrato de Sergio Andolcetti" data-i18n-alt="hero_photo_alt" fetchpriority="high" />
+      <figcaption data-i18n="hero_location">Buenos Aires, Argentina</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ========================= TRAYECTORIA (Gantt) ========================= -->
+<section class="section path" id="path" aria-labelledby="path-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="path-title" data-i18n="path_title">Trayectoria</h2>
+      <p class="section-intro" data-i18n="path_intro">Empecé en la industria, en producción, almacén y programación de la producción. Entre 2018 y 2019 tuve un emprendimiento propio de cartelería en madera, y después pasé seis años en Supply Chain en Galileo Technologies, donde terminé como Master Planner, planificando demanda y abastecimiento y automatizando reportes. Hoy, como Analista en Informática y estudiante de Ingeniería en Informática en UADE, me dedico al desarrollo de software, la IA aplicada y la automatización de procesos.</p>
+    </div>
+
+    <div class="gantt" id="gantt">
+      <ol class="gantt-lanes">
+        <li class="lane" style="--from:2013.17; --to:2018.67">
+          <div class="lane-label">
+            <span class="lane-name" data-i18n="lane_industry">Industria: producción y almacén</span>
+            <span class="lane-years">2013 – 2018</span>
+          </div>
+          <div class="lane-track"><span class="bar bar-industry"></span></div>
+        </li>
+        <li class="lane" style="--from:2018.67; --to:2019.75">
+          <div class="lane-label">
+            <span class="lane-name" data-i18n="lane_venture">Emprendimiento: cartelería en madera</span>
+            <span class="lane-years">2018 – 2019</span>
+          </div>
+          <div class="lane-track"><span class="bar bar-venture"></span></div>
+        </li>
+        <li class="lane" style="--from:2019.75; --to:2026">
+          <div class="lane-label">
+            <span class="lane-name" data-i18n="lane_scm">Supply Chain en Galileo Technologies</span>
+            <span class="lane-years">2019 – 2025</span>
+          </div>
+          <div class="lane-track">
+            <span class="bar bar-scm">
+              <span class="seg" style="--w:2.25" data-i18n="seg_scm_lead">Responsable</span>
+              <span class="seg" style="--w:2.08" data-i18n="seg_scm_admin">Administrativo</span>
+              <span class="seg" style="--w:1.92">Master Planner</span>
+            </span>
+          </div>
+        </li>
+        <li class="lane" style="--from:2022.17; --to:2026.98">
+          <div class="lane-label">
+            <span class="lane-name" data-i18n="lane_uade">Ingeniería en Informática, UADE</span>
+            <span class="lane-years" data-i18n="lane_since_2022">2022 – hoy</span>
+          </div>
+          <div class="lane-track"><span class="bar bar-study open"></span></div>
+        </li>
+        <li class="lane" style="--from:2023.25; --to:2026.98">
+          <div class="lane-label">
+            <span class="lane-name" data-i18n="lane_projects">Proyectos de software propios</span>
+            <span class="lane-years" data-i18n="lane_since_2023">2023 – hoy</span>
+          </div>
+          <div class="lane-track"><span class="bar bar-dev open"></span></div>
+        </li>
+      </ol>
+      <div class="gantt-axis" aria-hidden="true">
+        <span style="--y:2013">2013</span><span style="--y:2015">2015</span><span style="--y:2017">2017</span><span style="--y:2019">2019</span><span style="--y:2021">2021</span><span style="--y:2023">2023</span><span style="--y:2025">2025</span>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ===================== ABOUT ===================== -->
-<section id="about">
-  <div class="container">
-    <h2 class="section-head"><span class="big" data-i18n="about_title">Sobre Mí</span></h2>
-
-    <div class="window code-card">
-      <div class="win-bar">
-        <span class="dot"></span><span class="dot"></span><span class="dot"></span>
-        <span class="win-title">profile.js</span>
-      </div>
-      <pre class="code"><span class="row"><span class="c-com" data-i18n="about_code_comment">// perfil profesional</span></span><span class="row"><span class="c-kw">const</span> <span class="c-key">profile</span> <span class="c-punc">=</span> <span class="c-punc">{</span></span><span class="row">  <span class="c-key">experience</span><span class="c-punc">:</span> <span class="c-str" data-i18n="about_code_experience">"Experiencia en Supply Chain, planificación y procesos"</span><span class="c-punc">,</span></span><span class="row">  <span class="c-key">background</span><span class="c-punc">:</span> <span class="c-str">"Supply Chain + Data + Automation + Web"</span><span class="c-punc">,</span></span><span class="row">  <span class="c-key">focus</span><span class="c-punc">:</span> <span class="c-str" data-i18n="about_code_focus">"análisis de datos, automatización y desarrollo de herramientas"</span><span class="c-punc">,</span></span><span class="row">  <span class="c-key">approach</span><span class="c-punc">:</span> <span class="c-str" data-i18n="about_code_approach">"soluciones prácticas orientadas al negocio"</span><span class="c-punc">,</span></span><span class="row">  <span class="c-key">learning</span><span class="c-punc">:</span> <span class="c-str" data-i18n="about_code_learning">"Ingeniería en Informática @ UADE"</span><span class="c-punc">,</span></span><span class="row">  <span class="c-key">languages</span><span class="c-punc">:</span> <span class="c-punc">[</span><span class="c-str">"ES"</span><span class="c-punc">,</span> <span class="c-str">"EN"</span><span class="c-punc">,</span> <span class="c-str">"IT"</span><span class="c-punc">]</span><span class="c-punc">,</span></span><span class="row">  <span class="c-key">tools</span><span class="c-punc">:</span> <span class="c-punc">[</span><span class="c-str">"SQL"</span><span class="c-punc">,</span> <span class="c-str">"Power BI"</span><span class="c-punc">,</span> <span class="c-str">"Python"</span><span class="c-punc">,</span> <span class="c-str">"TypeScript"</span><span class="c-punc">,</span> <span class="c-str">"Streamlit"</span><span class="c-punc">,</span> <span class="c-str">"Excel"</span><span class="c-punc">,</span> <span class="c-str">"HTML"</span><span class="c-punc">,</span> <span class="c-str">"CSS"</span><span class="c-punc">,</span> <span class="c-str">"JS"</span><span class="c-punc">]</span></span><span class="row"><span class="c-punc">}</span></span></pre>
+<!-- ========================= PROYECTOS ========================= -->
+<section class="section projects" id="projects" aria-labelledby="projects-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="projects-title" data-i18n="projects_title">Proyectos</h2>
+      <p class="section-intro" data-i18n="projects_intro">Proyectos propios y colaborativos orientados a resolver problemas reales mediante tecnología, desarrollo de software, datos y automatización.</p>
     </div>
+
+    <div class="filters" role="group" data-i18n-aria="filter_label" aria-label="Filtrar proyectos por área">
+      <button type="button" data-filter="all" aria-pressed="true"><span data-i18n="filter_all">Todos</span> <span class="count"></span></button>
+      <button type="button" data-filter="web" aria-pressed="false"><span data-i18n="filter_web">Desarrollo web</span> <span class="count"></span></button>
+      <button type="button" data-filter="data" aria-pressed="false"><span data-i18n="filter_data">Datos</span> <span class="count"></span></button>
+      <button type="button" data-filter="auto" aria-pressed="false"><span data-i18n="filter_auto">Automatización</span> <span class="count"></span></button>
+      <button type="button" data-filter="iot" aria-pressed="false"><span data-i18n="filter_iot">IoT</span> <span class="count"></span></button>
+      <button type="button" data-filter="infra" aria-pressed="false"><span data-i18n="filter_infra">Infraestructura</span> <span class="count"></span></button>
+      <button type="button" data-filter="desktop" aria-pressed="false"><span data-i18n="filter_desktop">Escritorio</span> <span class="count"></span></button>
+    </div>
+    <p class="filter-result" id="filterResult" role="status" aria-live="polite"></p>
+
+    <div class="cases">
+
+      <!-- IRIS -->
+      <article class="case" data-cat="web data" aria-labelledby="case-iris">
+        <div class="case-media">
+          <div class="flow" role="img" aria-label="Diagrama de IRIS: fuentes científicas públicas, unificación, resumen y biblioteca" data-i18n-aria="iris_alt">
+            <div class="flow-row"><span class="node node-src" data-i18n="flow_iris_src">Bases científicas públicas</span></div>
+            <span class="flow-arrow" aria-hidden="true"></span>
+            <div class="flow-row"><span class="node node-key" data-i18n="flow_iris_merge">Unifica y elimina duplicados</span></div>
+            <span class="flow-arrow" aria-hidden="true"></span>
+            <div class="flow-row"><span class="node" data-i18n="flow_iris_summary">Resumen para lectura rápida</span></div>
+            <span class="flow-arrow" aria-hidden="true"></span>
+            <div class="flow-row"><span class="node node-out" data-i18n="flow_iris_library">Biblioteca con estados y notas</span></div>
+            <p class="flow-note" data-i18n="flow_iris_note">Enfoque inicial: literatura médica y oftalmología.</p>
+          </div>
+        </div>
+        <div class="case-body">
+          <header class="case-head">
+            <p class="case-kind" data-i18n="kind_docplatform">Plataforma documental científica</p>
+            <h3 id="case-iris">IRIS</h3>
+            <p class="badge badge-wip" data-i18n="iris_status">En desarrollo</p>
+          </header>
+          <p class="case-summary" data-i18n="iris_summary">Plataforma documental científica para buscar, organizar y seguir publicaciones, pensada para que profesionales de la salud se mantengan al día con la literatura de su especialidad.</p>
+          <dl class="case-facts">
+            <dt data-i18n="fact_problem">Problema</dt>
+            <dd data-i18n="iris_problem">Mantenerse al día con la literatura de una especialidad implica buscar a mano en varias fuentes, encontrar el mismo trabajo repetido y perder lo que se quería leer.</dd>
+            <dt data-i18n="fact_solution">Solución</dt>
+            <dd data-i18n="iris_solution">Reúne en un solo lugar resultados de bases científicas públicas, unifica los duplicados, muestra un resumen de cada publicación para decidir rápido qué leer y guarda una biblioteca personal con estados y notas. El enfoque inicial es la oftalmología, con la idea de ampliarlo a otras áreas.</dd>
+            <dt data-i18n="fact_state">Estado</dt>
+            <dd data-i18n="iris_state">En desarrollo, con acceso privado por invitación. Cuenta con tests automatizados unitarios, de integración y end-to-end.</dd>
+          </dl>
+          <ul class="stack" data-i18n-aria="stack_label" aria-label="Tecnologías">
+            <li>Next.js</li><li>TypeScript</li><li>PostgreSQL</li><li>Prisma</li><li>Tailwind CSS</li><li>Vitest</li><li>Playwright</li>
+          </ul>
+          <p class="case-note" data-i18n="repo_private">Repositorio privado.</p>
+        </div>
+      </article>
+
+      <!-- MICRO TRACK UADE -->
+      <article class="case" data-cat="iot data" aria-labelledby="case-mt">
+        <div class="case-media">
+          <button type="button" class="media-open" data-gallery='[{"src":"./img/microtrack-panel.webp","t":"gal_mt1_t","s":"gal_mt1_s"}]' data-i18n-aria="mt_gallery" aria-label="Ampliar captura del panel de MICRO TRACK UADE">
+            <img src="./img/microtrack-panel.webp" srcset="./img/microtrack-panel-720.webp 720w, ./img/microtrack-panel.webp 1440w" sizes="(max-width: 900px) calc(100vw - 48px), 450px" width="1440" height="900" loading="lazy" decoding="async" alt="Panel de MICRO TRACK UADE con datos de demostración" data-i18n-alt="mt_alt" />
+          </button>
+        </div>
+        <div class="case-body">
+          <header class="case-head">
+            <p class="case-kind" data-i18n="kind_iot">IoT y hardware</p>
+            <h3 id="case-mt">MICRO TRACK UADE</h3>
+            <p class="badge badge-wip" data-i18n="mt_status">Proyecto académico en equipo</p>
+          </header>
+          <p class="case-summary" data-i18n="mt_summary">Prototipo académico desarrollado en equipo en UADE para ubicar por habitación a los gatos del campus, con Wi-Fi y ESP32.</p>
+          <dl class="case-facts">
+            <dt data-i18n="fact_problem">Problema</dt>
+            <dd data-i18n="mt_problem">Saber en qué zona del campus están Otto, Luigi y Nala, los gatos de UADE, con un dispositivo pequeño que pueda llevar un collar. La seguridad y el bienestar de los gatos tienen prioridad sobre cualquier otro requisito.</dd>
+            <dt data-i18n="fact_solution">Solución</dt>
+            <dd data-i18n="mt_solution">La tecnología principal es el fingerprinting de RSSI por Wi-Fi: el dispositivo escanea las redes cercanas y envía la intensidad de cada señal por MQTT. Un backend en Python guarda las lecturas y estima la habitación comparándolas con muestras de calibración. Un panel web muestra la ubicación sobre el plano, el historial y la exportación a CSV, con cuentas por rol. Las pruebas se realizan con una placa ESP32-C3; el dispositivo previsto para el collar es una XIAO ESP32-C6.</dd>
+            <dt data-i18n="fact_done">Implementado</dt>
+            <dd data-i18n="mt_done">Firmware para la placa ESP32-C3 de pruebas que escanea Wi-Fi y publica por MQTT, backend con estimación por habitación y panel web con plano, historial, exportación a CSV, calibración y cuentas por rol. Incluye simulador y tests.</dd>
+            <dt data-i18n="fact_wip">En desarrollo</dt>
+            <dd data-i18n="mt_wip">Calibración y validación en una red doméstica, para medir la precisión por habitación. BLE se está evaluando como alternativa.</dd>
+            <dt data-i18n="fact_planned">Previsto</dt>
+            <dd data-i18n="mt_planned">Dispositivo final con XIAO ESP32-C6. Reporte de ubicación cada cinco minutos como objetivo, con modos de ahorro de 10 a 30 minutos. GPS/GNSS como complemento en exteriores, todavía no implementado. Pruebas en el campus, sujetas al permiso de UADE.</dd>
+            <dt data-i18n="fact_pending">Pruebas pendientes</dt>
+            <dd data-i18n="mt_pending">Precisión por habitación, frecuencia de reporte, autonomía de la batería, consumo, carcasa para el collar y funcionamiento en el campus. Ninguno de estos puntos está validado todavía.</dd>
+          </dl>
+          <ul class="stack" data-i18n-aria="stack_label" aria-label="Tecnologías">
+            <li>ESP32-C3</li><li>C++ (PlatformIO)</li><li>MQTT</li><li>Python</li><li>FastAPI</li><li>SQLite</li><li>Docker</li>
+          </ul>
+          <p class="case-note" data-i18n="repo_private_demo">Repositorio privado. La captura muestra el panel con datos de demostración.</p>
+        </div>
+      </article>
+
+      <!-- NEXO SALUD -->
+      <article class="case" data-cat="web" aria-labelledby="case-nexo">
+        <div class="case-media">
+          <button type="button" class="media-open" data-gallery='[{"src":"./img/nexo-home.webp","t":"gal_nexo1_t","s":"gal_nexo1_s"},{"src":"./img/nexo-profesionales.webp","t":"gal_nexo2_t","s":"gal_nexo2_s"}]' data-i18n-aria="nexo_gallery" aria-label="Ampliar capturas de NEXO Salud">
+            <img src="./img/nexo-home.webp" srcset="./img/nexo-home-720.webp 720w, ./img/nexo-home.webp 1440w" sizes="(max-width: 900px) calc(100vw - 48px), 450px" width="1440" height="900" loading="lazy" decoding="async" alt="Página de inicio de NEXO Salud" data-i18n-alt="nexo_alt" />
+          </button>
+        </div>
+        <div class="case-body">
+          <header class="case-head">
+            <p class="case-kind" data-i18n="kind_fullstack">Aplicación web full-stack</p>
+            <h3 id="case-nexo">NEXO Salud</h3>
+            <p class="badge badge-done" data-i18n="nexo_status">Entregado, con demo pública</p>
+          </header>
+          <p class="case-summary" data-i18n="nexo_summary">Sistema de turnos médicos para el Proyecto Integrador de Testing de Aplicaciones de UADE.</p>
+          <dl class="case-facts">
+            <dt data-i18n="fact_problem">Problema</dt>
+            <dd data-i18n="nexo_problem">Los pacientes tienen que poder reservar y cancelar turnos sin superponerse entre sí ni con la agenda de cada profesional, aunque dos personas reserven al mismo tiempo.</dd>
+            <dt data-i18n="fact_solution">Solución</dt>
+            <dd data-i18n="nexo_solution">Registro e inicio de sesión con JWT, profesionales y especialidades, disponibilidad real, y reserva y cancelación controladas por diez reglas de negocio. Para evitar turnos duplicados combina transacciones Serializable con exclusion constraints de PostgreSQL, y se valida con tests unitarios y de integración.</dd>
+            <dt data-i18n="fact_role">Mi participación</dt>
+            <dd data-i18n="nexo_role">Desarrollé la aplicación con asistencia de herramientas de IA y participé en la etapa final de testing, en la que también colaboró el equipo.</dd>
+          </dl>
+          <ul class="stack" data-i18n-aria="stack_label" aria-label="Tecnologías">
+            <li>Next.js</li><li>TypeScript</li><li>PostgreSQL</li><li>Prisma</li><li>Docker</li><li>JWT</li><li>Tailwind CSS</li>
+          </ul>
+          <div class="case-links">
+            <a class="link-btn primary" href="https://nexo-salud.vercel.app" target="_blank" rel="noopener noreferrer" data-i18n="btn_demo">Ver demo</a>
+            <a class="link-btn" href="https://github.com/S-Andol/nexo-salud" target="_blank" rel="noopener noreferrer" data-i18n="btn_code">Ver código</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- AGENTE LABORAL GEN -->
+      <article class="case" data-cat="auto data" aria-labelledby="case-gen">
+        <div class="case-media">
+          <button type="button" class="media-open" data-gallery='[{"src":"./img/gen-main.webp","t":"gal_gen1_t","s":"gal_gen1_s"},{"src":"./img/gen-cv.webp","t":"gal_gen2_t","s":"gal_gen2_s"},{"src":"./img/gen-resultados.webp","t":"gal_gen3_t","s":"gal_gen3_s"}]' data-i18n-aria="gen_gallery" aria-label="Ampliar capturas de Agente Laboral Gen">
+            <img src="./img/gen-main.webp" srcset="./img/gen-main-800.webp 800w, ./img/gen-main.webp 1600w" sizes="(max-width: 900px) calc(100vw - 48px), 450px" width="1600" height="725" loading="lazy" decoding="async" alt="Pantalla principal de Agente Laboral Gen" data-i18n-alt="gen_alt" />
+          </button>
+        </div>
+        <div class="case-body">
+          <header class="case-head">
+            <p class="case-kind" data-i18n="kind_python_app">Aplicación en Python</p>
+            <h3 id="case-gen">Agente Laboral Gen</h3>
+            <p class="badge badge-done" data-i18n="gen_status">Funcional, versión local y alojada</p>
+          </header>
+          <p class="case-summary" data-i18n="gen_summary">Del CV a una lista de ofertas reales, clasificadas y listas para exportar.</p>
+          <dl class="case-facts">
+            <dt data-i18n="fact_problem">Problema</dt>
+            <dd data-i18n="gen_problem">Buscar trabajo en varios portales lleva tiempo: hay que convertir el CV en búsquedas, revisar avisos repetidos y decidir cuáles conviene mirar.</dd>
+            <dt data-i18n="fact_solution">Solución</dt>
+            <dd data-i18n="gen_solution">Analiza el CV en PDF o Word, detecta habilidades y categorías laborales y propone búsquedas. Consulta ofertas reales en Computrabajo y Bumeran, elimina duplicados, clasifica las oportunidades y exporta los resultados a Excel, desde una interfaz en Streamlit.</dd>
+            <dt data-i18n="fact_state">Estado</dt>
+            <dd data-i18n="gen_state">Tiene una versión local, con un modo demo sin conexión, y una instancia alojada en infraestructura propia con acceso restringido. Clasifica por reglas, sin IA externa ni APIs pagas.</dd>
+          </dl>
+          <ul class="stack" data-i18n-aria="stack_label" aria-label="Tecnologías">
+            <li>Python</li><li>Streamlit</li><li>Pandas</li><li>BeautifulSoup</li><li>Requests</li><li>Playwright</li><li>OpenPyXL</li><li>pypdf</li><li>python-docx</li>
+          </ul>
+          <div class="case-links">
+            <a class="link-btn primary" href="https://github.com/sergio-Andol/agente-laboral-gen" target="_blank" rel="noopener noreferrer" data-i18n="btn_code">Ver código</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- ANDOLSERVER -->
+      <article class="case" data-cat="infra auto" aria-labelledby="case-srv">
+        <div class="case-media">
+          <svg class="srv-diagram" viewBox="0 0 360 225" role="img" data-i18n-aria="srv_alt" aria-label="Diagrama conceptual de AndolServer: servidor Ubuntu con Docker, acceso remoto por SSH y Tailscale, publicación con Cloudflare Tunnel, seguridad con UFW, Fail2ban y ClamAV, almacenamiento con Samba, automatización con Bash y systemd y monitorización con Netdata.">
+            <defs>
+              <pattern id="srvDots" width="12" height="12" patternUnits="userSpaceOnUse"><circle class="srv-dot" cx="1" cy="1" r="0.8" /></pattern>
+            </defs>
+            <rect class="srv-bg" x="0.5" y="0.5" width="359" height="224" rx="8" />
+            <rect x="0.5" y="0.5" width="359" height="224" rx="8" fill="url(#srvDots)" />
+
+            <g class="srv-links">
+              <path d="M180 50V70M110 113H130M230 113H250M180 148V158M60 158H300M60 158V168M180 158V168M300 158V168" />
+            </g>
+
+            <text class="srv-label" x="180" y="15" data-i18n="srv_d_sec">Seguridad</text>
+            <rect class="srv-node srv-warn" x="95" y="22" width="170" height="28" rx="4" />
+            <text class="srv-text srv-t-warn" x="180" y="40">UFW · Fail2ban · ClamAV</text>
+
+            <text class="srv-label" x="60" y="93" data-i18n="srv_d_remote">Acceso remoto</text>
+            <rect class="srv-node srv-src" x="10" y="99" width="100" height="28" rx="4" />
+            <text class="srv-text srv-t-src" x="60" y="117">SSH · Tailscale</text>
+
+            <text class="srv-label" x="300" y="93" data-i18n="srv_d_pub">Publicación</text>
+            <rect class="srv-node srv-out" x="250" y="99" width="100" height="28" rx="4" />
+            <text class="srv-text srv-t-out" x="300" y="117">Cloudflare Tunnel</text>
+
+            <rect class="srv-node srv-key" x="130" y="70" width="100" height="78" rx="6" />
+            <text class="srv-text srv-t-key" x="180" y="89">Ubuntu Server</text>
+            <rect class="srv-slot" x="142" y="97" width="76" height="6" rx="1.5" />
+            <rect class="srv-slot" x="142" y="107" width="76" height="6" rx="1.5" />
+            <circle class="srv-led" cx="211" cy="100" r="1.6" />
+            <circle class="srv-led" cx="211" cy="110" r="1.6" />
+            <rect class="srv-node srv-src" x="150" y="120" width="60" height="20" rx="3" />
+            <text class="srv-text srv-t-src srv-small" x="180" y="134">Docker</text>
+
+            <rect class="srv-node" x="10" y="168" width="100" height="28" rx="4" />
+            <text class="srv-text" x="60" y="186">Samba</text>
+            <text class="srv-label" x="60" y="213" data-i18n="srv_d_storage">Almacenamiento</text>
+
+            <rect class="srv-node" x="130" y="168" width="100" height="28" rx="4" />
+            <text class="srv-text" x="180" y="186">Bash · systemd</text>
+            <text class="srv-label" x="180" y="213" data-i18n="srv_d_auto">Automatización</text>
+
+            <rect class="srv-node" x="250" y="168" width="100" height="28" rx="4" />
+            <text class="srv-text" x="300" y="186">Netdata</text>
+            <text class="srv-label" x="300" y="213" data-i18n="srv_d_mon">Monitorización</text>
+          </svg>
+        </div>
+        <div class="case-body">
+          <header class="case-head">
+            <p class="case-kind" data-i18n="kind_infra">Infraestructura y administración de sistemas</p>
+            <h3 id="case-srv">AndolServer</h3>
+            <p class="badge badge-done" data-i18n="srv_status">Operativo, en evolución</p>
+          </header>
+          <p class="case-summary" data-i18n="srv_summary">Infraestructura tecnológica propia basada en Linux para el alojamiento de aplicaciones, administración de servicios, almacenamiento, acceso remoto, automatización y monitorización.</p>
+          <dl class="case-facts">
+            <dt data-i18n="fact_problem">Problema</dt>
+            <dd data-i18n="srv_problem">Disponer de una infraestructura propia que permita alojar aplicaciones, administrar servicios, centralizar archivos y automatizar tareas sin depender exclusivamente de plataformas externas.</dd>
+            <dt data-i18n="fact_solution">Solución</dt>
+            <dd data-i18n="srv_solution">Implementación y administración de un servidor Linux que integra contenedores, almacenamiento compartido, redes privadas, acceso remoto, publicación de aplicaciones mediante dominios propios, monitorización y automatización de tareas.</dd>
+            <dt data-i18n="fact_done">Implementado</dt>
+            <dd>
+              <ul class="case-list">
+                <li data-i18n="srv_f1">Administración de Ubuntu Server.</li>
+                <li data-i18n="srv_f2">Despliegue y alojamiento de aplicaciones mediante Docker.</li>
+                <li data-i18n="srv_f3">Acceso remoto mediante SSH y Tailscale.</li>
+                <li data-i18n="srv_f4">Almacenamiento compartido mediante Samba.</li>
+                <li data-i18n="srv_f5">Gestión de firewall con UFW.</li>
+                <li data-i18n="srv_f6">Protección y control de accesos.</li>
+                <li data-i18n="srv_f7">Publicación de aplicaciones mediante Cloudflare Tunnel.</li>
+                <li data-i18n="srv_f8">Automatización de respaldos mediante Bash y systemd.</li>
+                <li data-i18n="srv_f9">Monitorización de recursos y servicios mediante Netdata.</li>
+                <li data-i18n="srv_f10">Tareas programadas y controles de seguridad.</li>
+              </ul>
+            </dd>
+            <dt data-i18n="fact_state">Estado</dt>
+            <dd data-i18n="srv_state">Infraestructura operativa utilizada para alojar proyectos propios y académicos, con mejoras continuas en seguridad, automatización, disponibilidad y administración de servicios.</dd>
+          </dl>
+          <ul class="stack" data-i18n-aria="stack_label" aria-label="Tecnologías">
+            <li>Ubuntu</li><li>Linux</li><li>Docker</li><li>Bash</li><li>SSH</li><li>Samba</li><li>Tailscale</li><li>Cloudflare</li><li>UFW</li><li>systemd</li><li>Netdata</li><li>Fail2ban</li><li>ClamAV</li>
+          </ul>
+          <p class="case-note" data-i18n="srv_note">Infraestructura privada: no se publican direcciones, accesos ni configuraciones.</p>
+        </div>
+      </article>
+
+      <!-- METADATA TOOL -->
+      <article class="case" data-cat="desktop" aria-labelledby="case-meta">
+        <div class="case-media">
+          <div class="flow" role="img" aria-label="Diagrama de Metadata Tool: archivo, inspección de metadatos y copia limpia" data-i18n-aria="meta_alt">
+            <div class="flow-row"><span class="node node-src" data-i18n="flow_meta_in">Foto o carpeta</span></div>
+            <span class="flow-arrow" aria-hidden="true"></span>
+            <div class="flow-row"><span class="node" data-i18n="flow_meta_inspect">Metadatos y GPS</span><span class="node" data-i18n="flow_meta_sha">SHA-256: duplicados exactos</span><span class="node" data-i18n="flow_meta_phash">pHash: imágenes similares</span></div>
+            <span class="flow-arrow" aria-hidden="true"></span>
+            <div class="flow-row"><span class="node node-out" data-i18n="flow_meta_out">Copia sin GPS o sin metadatos</span></div>
+            <p class="flow-note" data-i18n="flow_meta_orig">El archivo original no se modifica.</p>
+          </div>
+        </div>
+        <div class="case-body">
+          <header class="case-head">
+            <p class="case-kind" data-i18n="kind_desktop">Aplicación de escritorio</p>
+            <h3 id="case-meta">Metadata Tool</h3>
+            <p class="badge badge-done" data-i18n="meta_status">Versión 1.0.0 publicada</p>
+          </header>
+          <p class="case-summary" data-i18n="meta_summary">Revisa y limpia los metadatos de fotos y archivos antes de compartirlos.</p>
+          <dl class="case-facts">
+            <dt data-i18n="fact_problem">Problema</dt>
+            <dd data-i18n="meta_problem">Las fotos guardan metadatos, como coordenadas GPS o el modelo de cámara, que pueden exponer información privada sin que uno lo note.</dd>
+            <dt data-i18n="fact_solution">Solución</dt>
+            <dd data-i18n="meta_solution">Inspecciona los metadatos de imágenes, incluido HEIC, y de otros archivos; detecta coordenadas GPS y calcula SHA-256 y pHash para encontrar duplicados exactos o imágenes visualmente similares. Analiza carpetas completas y crea copias sin GPS o sin metadatos, sin modificar nunca el archivo original.</dd>
+            <dt data-i18n="fact_state">Estado</dt>
+            <dd data-i18n="meta_state">Versión 1.0.0 para Windows, descargable desde GitHub Releases.</dd>
+          </dl>
+          <ul class="stack" data-i18n-aria="stack_label" aria-label="Tecnologías">
+            <li>Python</li><li>Tkinter</li><li>ExifTool</li><li>Pillow</li><li>ImageHash</li><li>PyInstaller</li>
+          </ul>
+          <div class="case-links">
+            <a class="link-btn primary" href="https://github.com/S-Andol/metadata-tool/releases/tag/v1.0.0" target="_blank" rel="noopener noreferrer" data-i18n="btn_download">Descargar para Windows</a>
+            <a class="link-btn" href="https://github.com/S-Andol/metadata-tool" target="_blank" rel="noopener noreferrer" data-i18n="btn_code">Ver código</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <h3 class="others-title" data-i18n="others_title">Otros proyectos</h3>
+    <ul class="others">
+      <li class="other" data-cat="auto data">
+        <div class="other-head"><h4>Agente Buscador Laboral</h4><span class="other-kind" data-i18n="kind_agent">Agente en Python</span></div>
+        <p data-i18n="other_buscador">Revisa portales de empleo, filtra por fecha, zona y palabras clave, evita avisos repetidos y genera reportes en Excel por mes. La decisión de postular queda en manos del usuario.</p>
+        <p class="other-stack">Python, pandas, Playwright, BeautifulSoup, openpyxl</p>
+        <div class="other-links">
+          <button type="button" class="text-btn" data-gallery='[{"src":"./img/agente-resumen.webp","t":"gal_resumen_t","s":"gal_resumen_s"},{"src":"./img/agente-todos.webp","t":"gal_todos_t","s":"gal_todos_s"}]' data-i18n="btn_screens">Ver capturas</button>
+          <a href="https://github.com/sergio-Andol/agente-buscador-laboral" target="_blank" rel="noopener noreferrer" data-i18n="btn_code">Ver código</a>
+        </div>
+      </li>
+      <li class="other" data-cat="web">
+        <div class="other-head"><h4>BasuralMap</h4><span class="other-kind" data-i18n="kind_prototype">Prototipo web</span></div>
+        <p data-i18n="other_basural">Prototipo front-end para reportar y gestionar basurales a cielo abierto: mapa público, reporte geolocalizado y panel municipal con indicadores, con datos de demostración.</p>
+        <p class="other-stack">HTML, CSS, JavaScript, Leaflet, Chart.js</p>
+        <div class="other-links">
+          <button type="button" class="text-btn" data-gallery='[{"src":"./img/basural-panel.webp","t":"gal_basural_t","s":"gal_basural_s"}]' data-i18n="btn_screens">Ver capturas</button>
+          <a href="https://s-andol.github.io/BasuralMap/" target="_blank" rel="noopener noreferrer" data-i18n="btn_demo">Ver demo</a>
+          <a href="https://github.com/S-Andol/BasuralMap" target="_blank" rel="noopener noreferrer" data-i18n="btn_code">Ver código</a>
+        </div>
+      </li>
+      <li class="other" data-cat="web">
+        <div class="other-head"><h4>El Gran Mosquito</h4><span class="other-kind" data-i18n="kind_personal">Proyecto personal</span></div>
+        <p data-i18n="other_mosquito">Propuesta de sitio web para una parrilla de Almagro, con carta, horarios con estado abierto o cerrado en tiempo real y reservas por WhatsApp. En desarrollo.</p>
+        <p class="other-stack">React, TypeScript, Vite, Tailwind CSS</p>
+        <div class="other-links"><span class="muted-note" data-i18n="repo_private">Repositorio privado.</span></div>
+      </li>
+      <li class="other" data-cat="data">
+        <div class="other-head"><h4 data-i18n="dash_title">Dashboard de órdenes de venta</h4><span class="other-kind">Power BI</span></div>
+        <p data-i18n="other_dashboard">Seguimiento de órdenes, clientes y métodos de envío, con modelado de datos y KPIs.</p>
+        <p class="other-stack">Power BI, SQL</p>
+        <div class="other-links">
+          <button type="button" class="text-btn" data-gallery='[{"src":"./img/dashboard.webp","t":"gal_dash_t","s":"gal_dash_s"}]' data-i18n="btn_screens">Ver capturas</button>
+          <a href="https://github.com/sergio-Andol/Data-Analytics-Project" target="_blank" rel="noopener noreferrer" data-i18n="btn_code">Ver código</a>
+        </div>
+      </li>
+      <li class="other" data-cat="auto">
+        <div class="other-head"><h4 data-i18n="ig_title">Automatización de Instagram a WhatsApp</h4><span class="other-kind">No-code</span></div>
+        <p data-i18n="other_ig">Flujo que responde comentarios en Instagram y deriva las consultas a WhatsApp para agilizar el primer contacto.</p>
+        <p class="other-stack">ManyChat, Instagram, WhatsApp Business</p>
+        <div class="other-links">
+          <button type="button" class="text-btn" data-gallery='[{"src":"./img/instagram-whatsapp.webp","t":"gal_ig_t","s":"gal_ig_s"}]' data-i18n="btn_screens">Ver capturas</button>
+          <a href="https://docs.google.com/document/d/18VgB-cTHXMP8T9hL74V7rQLQ9lwM5jnn9aUUElCrtIU/edit?usp=sharing" target="_blank" rel="noopener noreferrer" data-i18n="btn_docs">Ver documentación</a>
+        </div>
+      </li>
+      <li class="other" data-cat="web">
+        <div class="other-head"><h4>Terapia Animal</h4><span class="other-kind" data-i18n="kind_site">Sitio web</span></div>
+        <p data-i18n="other_terapia">Sitio institucional de servicios, con foco en una navegación simple.</p>
+        <p class="other-stack">HTML, CSS</p>
+        <div class="other-links">
+          <button type="button" class="text-btn" data-gallery='[{"src":"./img/terapia-animal.webp","t":"gal_terapia_t","s":"gal_terapia_s"}]' data-i18n="btn_screens">Ver capturas</button>
+          <a href="https://s-andol.github.io/Terapia-Animal/" target="_blank" rel="noopener noreferrer" data-i18n="btn_site">Ver sitio</a>
+        </div>
+      </li>
+      <li class="other" data-cat="web">
+        <div class="other-head"><h4>Eureka</h4><span class="other-kind" data-i18n="kind_site">Sitio web</span></div>
+        <p data-i18n="other_eureka">Plataforma educativa responsive, desarrollada como proyecto final de Diseño Web en UADE.</p>
+        <p class="other-stack">HTML, CSS</p>
+        <div class="other-links">
+          <button type="button" class="text-btn" data-gallery='[{"src":"./img/eureka.webp","t":"gal_eureka_t","s":"gal_eureka_s"}]' data-i18n="btn_screens">Ver capturas</button>
+          <a href="https://sergio-andol.github.io/TPO-Eureka/" target="_blank" rel="noopener noreferrer" data-i18n="btn_site">Ver sitio</a>
+        </div>
+      </li>
+    </ul>
   </div>
 </section>
 
-<!-- ===================== SKILLS ===================== -->
-<section id="skills">
-  <div class="container">
-    <h2 class="section-head"><span class="big" data-i18n="skills_title">Habilidades</span></h2>
-
-    <div class="skill-cats">
-      <div class="skill-cat reveal">
-        <div class="cat-head"><span class="t-prompt">$</span> skills <span class="flag">--data</span></div>
-        <h3 class="cat-title" data-i18n="skillcat_data">Data &amp; BI</h3>
-        <div class="chips">
-          <span class="chip">SQL</span>
-          <span class="chip">PostgreSQL</span>
-          <span class="chip">Power BI</span>
-          <span class="chip">Excel</span>
-          <span class="chip">Data Analytics</span>
-          <span class="chip">Pandas</span>
-          <span class="chip" data-i18n="skill_report_chip">Reporting</span>
-        </div>
-      </div>
-
-      <div class="skill-cat reveal">
-        <div class="cat-head"><span class="t-prompt">$</span> skills <span class="flag">--dev</span></div>
-        <h3 class="cat-title" data-i18n="skillcat_dev">Desarrollo</h3>
-        <div class="chips">
-          <span class="chip alt">HTML</span>
-          <span class="chip alt">CSS</span>
-          <span class="chip alt">JavaScript</span>
-          <span class="chip alt">TypeScript</span>
-          <span class="chip alt">React / Next.js</span>
-          <span class="chip alt">Python</span>
-          <span class="chip alt">Streamlit</span>
-          <span class="chip alt">Testing</span>
-          <span class="chip alt">Git / GitHub</span>
-        </div>
-      </div>
-
-      <div class="skill-cat reveal">
-        <div class="cat-head"><span class="t-prompt">$</span> skills <span class="flag">--auto</span></div>
-        <h3 class="cat-title" data-i18n="skillcat_auto">Automatización &amp; Apps</h3>
-        <div class="chips">
-          <span class="chip alt">Web Scraping</span>
-          <span class="chip alt">Playwright</span>
-          <span class="chip alt">BeautifulSoup</span>
-          <span class="chip alt">Requests</span>
-          <span class="chip alt" data-i18n="skill_auto_chip">Automatización</span>
-          <span class="chip alt" data-i18n="skill_agents_chip">Agentes</span>
-          <span class="chip alt" data-i18n="skill_desktop_chip">Apps de escritorio</span>
-        </div>
-      </div>
-
-      <div class="skill-cat reveal">
-        <div class="cat-head"><span class="t-prompt">$</span> skills <span class="flag">--ops</span></div>
-        <h3 class="cat-title" data-i18n="skillcat_ops">Operaciones</h3>
-        <div class="chips">
-          <span class="chip" data-i18n="skill_scm_chip">Supply Chain</span>
-          <span class="chip" data-i18n="skill_plan_chip">Planificación</span>
-          <span class="chip">SAP / ERP</span>
-          <span class="chip" data-i18n="skill_improve_chip">Mejora de procesos</span>
-          <span class="chip">KPIs</span>
-          <span class="chip" data-i18n="skill_inventory_chip">Inventarios</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===================== EXPERIENCE ===================== -->
-<section id="experience">
-  <div class="container">
-    <h2 class="section-head"><span class="big" data-i18n="exp_title">Experiencia y Formación</span></h2>
-
-    <div class="timeline">
-      <div class="tl-item reveal">
-        <div class="tl-node"></div>
-        <div class="tl-card">
-          <div class="tl-head">
-            <h3 data-i18n="job1_title">Master Planner | Galileo Technologies S.A.</h3>
-            <span class="tl-date" data-i18n="job1_date">Febrero 2024 – Diciembre 2025</span>
-          </div>
-          <ul>
-            <li data-i18n="job1_li1">Planifiqué la demanda y el abastecimiento para asegurar la disponibilidad de materiales y reducir el riesgo de quiebres de stock.</li>
-            <li data-i18n="job1_li2">Consolidé y analicé información de ERP, bases de datos y Excel para dar soporte a decisiones operativas con datos confiables.</li>
-            <li data-i18n="job1_li3">Automaticé y estandaricé reportes e indicadores, dando mayor visibilidad al estado de abastecimiento y planificación.</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="tl-item reveal">
-        <div class="tl-node"></div>
-        <div class="tl-card">
-          <div class="tl-head">
-            <h3 data-i18n="job2_title">Administrativo Supply Chain | Galileo Technologies S.A.</h3>
-            <span class="tl-date" data-i18n="job2_date">Enero 2022 – Enero 2024</span>
-          </div>
-          <ul>
-            <li data-i18n="job2_li1">Gestioné y di seguimiento a órdenes de venta y entregas, asegurando trazabilidad administrativa de punta a punta.</li>
-            <li data-i18n="job2_li3">Elaboré y analicé reportes operativos para dar visibilidad al estado de pedidos, inventarios y abastecimiento.</li>
-            <li data-i18n="job2_li4">Resolví incidencias y coordiné información entre áreas para destrabar operaciones y mejorar los tiempos de respuesta.</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="tl-item reveal">
-        <div class="tl-node"></div>
-        <div class="tl-card">
-          <div class="tl-head">
-            <h3 data-i18n="job3_title">Responsable de Supply Chain | Galileo Technologies S.A.</h3>
-            <span class="tl-date" data-i18n="job3_date">Octubre 2019 – Diciembre 2021</span>
-          </div>
-          <ul>
-            <li data-i18n="job3_li1">Fortalecí el control de inventarios y los niveles de stock para mejorar la disponibilidad y reducir faltantes.</li>
-            <li data-i18n="job3_li2">Implementé mejoras en procesos logísticos para hacerlos más ordenados, trazables y eficientes.</li>
-            <li data-i18n="job3_li3">Lideré y coordiné equipos operativos, alineando prioridades y responsabilidades.</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="tl-item reveal">
-        <div class="tl-node"></div>
-        <div class="tl-card">
-          <div class="tl-head">
-            <h3 data-i18n="job4_title">Supervisor de Producción | Cartones América Argentina S.A.</h3>
-            <span class="tl-date" data-i18n="job4_date">Septiembre 2017 – Septiembre 2019</span>
-          </div>
-          <ul>
-            <li data-i18n="job4_li1">Supervisé equipos de 10 a 30 personas por turno, organizando tareas y prioridades.</li>
-            <li data-i18n="job4_li2">Aseguré el cumplimiento de los planes productivos mediante un seguimiento operativo continuo.</li>
-            <li data-i18n="job4_li5">Coordiné información con logística, mantenimiento y administración para una operación alineada.</li>
-          </ul>
-        </div>
-      </div>
+<!-- ========================= EXPERIENCIA ========================= -->
+<section class="section experience" id="experience" aria-labelledby="exp-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="exp-title" data-i18n="exp_title">Experiencia</h2>
     </div>
 
-    <details class="prev-exp">
-      <summary data-i18n="exp_prev">Experiencia previa industrial (2013 – 2017)</summary>
-      <div class="prev-list">
-        <div class="prev-row"><span data-i18n="job5_title">Programador de Producción | Cartones América Argentina S.A.</span><span class="tl-date" data-i18n="job5_date">Enero 2017 – Agosto 2017</span></div>
-        <div class="prev-row"><span data-i18n="job6_title">Jefe de Almacén | Cartones América Argentina S.A.</span><span class="tl-date" data-i18n="job6_date">Septiembre 2015 – Diciembre 2016</span></div>
-        <div class="prev-row"><span data-i18n="job7_title">Asistente de Producción | Cartones América Argentina S.A.</span><span class="tl-date" data-i18n="job7_date">Marzo 2014 – Agosto 2015</span></div>
-        <div class="prev-row"><span data-i18n="job8_title">Asistente de Producción | Productos Termoformados S.R.L.</span><span class="tl-date" data-i18n="job8_date">Septiembre 2013 – Marzo 2014</span></div>
-        <div class="prev-row"><span data-i18n="job9_title">Operario de Producción | Productos Termoformados S.R.L.</span><span class="tl-date" data-i18n="job9_date">Marzo 2013 – Agosto 2013</span></div>
+    <div class="org">
+      <div class="org-head">
+        <h3>Galileo Technologies S.A.</h3>
+        <p class="org-meta" data-i18n="org_galileo_meta">Supply Chain, de 2019 a 2025</p>
+      </div>
+      <ol class="roles">
+        <li class="role">
+          <div class="role-head"><h4>Master Planner</h4><p class="role-dates" data-i18n="date_mp">Febrero 2024 – diciembre 2025</p></div>
+          <ul>
+            <li data-i18n="mp_1">Planificación de demanda y abastecimiento para asegurar la disponibilidad de materiales y reducir el riesgo de quiebres de stock.</li>
+            <li data-i18n="mp_2">Análisis de datos de demanda e inventario con información del ERP y Oracle, bases de datos y Excel, para respaldar decisiones operativas.</li>
+            <li data-i18n="mp_3">Automatización de reportes e indicadores con SQL y macros, que redujo errores y mejoró la consistencia de la información.</li>
+            <li data-i18n="mp_4">Coordinación con compras, logística y operaciones para el seguimiento de desvíos y del cumplimiento.</li>
+          </ul>
+        </li>
+        <li class="role">
+          <div class="role-head"><h4 data-i18n="role_admin">Administrativo de Supply Chain</h4><p class="role-dates" data-i18n="date_admin">Enero 2022 – enero 2024</p></div>
+          <ul>
+            <li data-i18n="adm_1">Seguimiento de órdenes de venta y entregas, con trazabilidad administrativa de punta a punta.</li>
+            <li data-i18n="adm_2">Digitalización de procesos y control de calidad de datos en el ERP.</li>
+            <li data-i18n="adm_3">Reportes operativos y macros que dieron visibilidad al estado de pedidos, inventarios y abastecimiento.</li>
+          </ul>
+        </li>
+        <li class="role">
+          <div class="role-head"><h4 data-i18n="role_lead">Responsable de Supply Chain</h4><p class="role-dates" data-i18n="date_lead">Octubre 2019 – diciembre 2021</p></div>
+          <ul>
+            <li data-i18n="lead_1">Control de inventarios y niveles de stock para mejorar la disponibilidad y reducir faltantes.</li>
+            <li data-i18n="lead_2">Mejora de procesos logísticos, documentación de incidencias y análisis de causa raíz.</li>
+            <li data-i18n="lead_3">Coordinación de equipos operativos, alineando prioridades y responsabilidades.</li>
+          </ul>
+        </li>
+      </ol>
+    </div>
+
+    <!-- Emprendimiento propio -->
+    <div class="org">
+      <div class="org-head">
+        <h3 data-i18n="org_venture">Emprendimiento independiente</h3>
+        <p class="org-meta" data-i18n="org_venture_meta">Cartelería personalizada en madera</p>
+      </div>
+      <ol class="roles">
+        <li class="role">
+          <div class="role-head"><h4 data-i18n="role_venture">Diseño y fabricación de cartelería en madera</h4><p class="role-dates" data-i18n="date_venture">Septiembre 2018 – septiembre 2019</p></div>
+          <ul>
+            <li data-i18n="ven_1">Diseño de carteles a medida a partir del pedido de cada cliente.</li>
+            <li data-i18n="ven_2">Fabricación y terminación de las piezas.</li>
+            <li data-i18n="ven_3">Compra y gestión de materiales.</li>
+            <li data-i18n="ven_4">Presupuestos y atención al cliente, desde la consulta hasta la entrega.</li>
+          </ul>
+        </li>
+      </ol>
+    </div>
+
+    <details class="earlier">
+      <summary><span data-i18n="earlier_title">Experiencia industrial anterior</span> <span class="earlier-years">2013 – 2018</span></summary>
+      <div class="earlier-body">
+        <div class="earlier-org">
+          <h3>Cartones América Argentina S.A.</h3>
+          <p class="earlier-note" data-i18n="cartones_period">Marzo 2014 – agosto 2018</p>
+          <p class="earlier-note" data-i18n="cartones_note">Producción y almacén, con uso de SAP en producción, calidad, compras y almacén.</p>
+          <!-- Puestos en orden cronológico, sin fechas por puesto -->
+          <ol class="earlier-roles" data-i18n-aria="cartones_seq" aria-label="Puestos en orden cronológico">
+            <li class="role-seq"><span class="seq-n" aria-hidden="true">1</span><span data-i18n="role_assistant">Asistente de producción</span></li>
+            <li class="role-seq"><span class="seq-n" aria-hidden="true">2</span><span data-i18n="role_supervisor">Supervisor de producción, con equipos de 10 a 30 personas por turno</span></li>
+            <li class="role-seq"><span class="seq-n" aria-hidden="true">3</span><span data-i18n="role_warehouse">Jefe de almacén</span></li>
+            <li class="role-seq"><span class="seq-n" aria-hidden="true">4</span><span data-i18n="role_programmer">Programador de producción</span></li>
+          </ol>
+        </div>
+        <div class="earlier-org">
+          <h3>Productos Termoformados S.R.L.</h3>
+          <ul class="earlier-roles">
+            <li><span data-i18n="role_assistant">Asistente de producción</span><span class="role-dates" data-i18n="date_assistant2">Sep 2013 – mar 2014</span></li>
+            <li><span data-i18n="role_operator">Operario de producción</span><span class="role-dates" data-i18n="date_operator">Mar 2013 – ago 2013</span></li>
+          </ul>
+        </div>
       </div>
     </details>
+  </div>
+</section>
 
-    <h3 class="sub-head" data-i18n="exp_edu">Formación Académica</h3>
+<!-- ========================= COMPETENCIAS ========================= -->
+<section class="section skills" id="skills" aria-labelledby="skills-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="skills-title" data-i18n="skills_title">Competencias</h2>
+      <p class="section-intro" data-i18n="skills_intro">Distingo lo que uso en trabajo o proyectos de lo que conozco o estoy aprendiendo.</p>
+    </div>
+
+    <ul class="legend" data-i18n-aria="legend_label" aria-label="Referencias">
+      <li><span class="lvl lvl-p" aria-hidden="true"></span><span data-i18n="lvl_p">Uso en trabajo o proyectos</span></li>
+      <li><span class="lvl lvl-k" aria-hidden="true"></span><span data-i18n="lvl_k">Conocimiento</span></li>
+      <li><span class="lvl lvl-f" aria-hidden="true"></span><span data-i18n="lvl_f">En formación</span></li>
+    </ul>
+
+    <div class="skill-groups">
+      <div class="skill-group">
+        <h3 data-i18n="sg_ai">Inteligencia artificial y LLMs</h3>
+        <ul class="skill-list">
+          <li data-level="p" data-i18n="sk_genai">IA generativa</li><li data-level="p">Prompt Engineering</li><li data-level="p">Claude Code</li><li data-level="p">ChatGPT</li><li data-level="k">Gemini</li><li data-level="p" data-i18n="sk_agents">Agentes de IA</li>
+        </ul>
+      </div>
+      <div class="skill-group">
+        <h3 data-i18n="sg_dev">Desarrollo de software</h3>
+        <ul class="skill-list">
+          <li data-level="p">Python</li><li data-level="p">TypeScript</li><li data-level="p">JavaScript</li><li data-level="p">Next.js</li><li data-level="p">HTML</li><li data-level="p">CSS</li><li data-level="p">Bootstrap</li><li data-level="p">Streamlit</li><li data-level="f">Java</li>
+        </ul>
+      </div>
+      <div class="skill-group">
+        <h3 data-i18n="sg_data">Datos y Business Intelligence</h3>
+        <ul class="skill-list">
+          <li data-level="p">SQL</li><li data-level="p">Power BI</li><li data-level="p">Excel</li><li data-level="p">PostgreSQL</li><li data-level="p">Oracle</li><li data-level="p">Pandas</li>
+        </ul>
+      </div>
+      <div class="skill-group">
+        <h3 data-i18n="sg_qa">Testing y QA</h3>
+        <ul class="skill-list">
+          <li data-level="p" data-i18n="sk_func">Testing funcional</li><li data-level="p" data-i18n="sk_int">Tests de integración</li><li data-level="p" data-i18n="sk_unit">Tests unitarios</li><li data-level="p">Playwright</li><li data-level="k" data-i18n="sk_autotest">Automatización de pruebas</li>
+        </ul>
+      </div>
+      <div class="skill-group">
+        <h3 data-i18n="sg_infra">Infraestructura e IoT</h3>
+        <ul class="skill-list">
+          <li data-level="p">Linux (Ubuntu)</li><li data-level="p" data-i18n="sk_servers">Administración de servidores Linux</li><li data-level="p">Docker</li><li data-level="p">Bash</li><li data-level="p">SSH</li><li data-level="p">systemd</li><li data-level="p">Cloudflare Tunnel</li><li data-level="p">Tailscale</li><li data-level="p" data-i18n="sk_git">Git y GitHub</li><li data-level="p">ESP32</li><li data-level="p">MQTT</li><li data-level="k" data-i18n="sk_networks">Redes</li>
+        </ul>
+      </div>
+      <div class="skill-group">
+        <h3 data-i18n="sg_ops">Gestión y operaciones</h3>
+        <ul class="skill-list">
+          <li data-level="p">Supply Chain</li><li data-level="p">Master Planning</li><li data-level="p">ERP (SAP, Oracle)</li><li data-level="p" data-i18n="sk_inventory">Inventarios</li><li data-level="p">KPIs</li><li data-level="p" data-i18n="sk_ci">Mejora continua</li><li data-level="k">Jira</li><li data-level="k">Trello</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================= FORMACIÓN ========================= -->
+<section class="section education" id="education" aria-labelledby="edu-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="edu-title" data-i18n="edu_title">Formación</h2>
+    </div>
+
     <div class="edu-grid">
-      <div class="edu-card reveal">
-        <h4 data-i18n="edu1_title">Ingeniería en Informática | UADE</h4>
-        <span class="tl-date" data-i18n="edu1_date">Marzo 2022 – Actualidad · En curso</span>
-        <ul>
-          <li data-i18n="edu1_li1">Programación orientada a objetos (Java)</li>
-          <li data-i18n="edu1_li3">Bases de datos relacionales y SQL</li>
-          <li data-i18n="edu1_li5">Análisis de requerimientos y procesos</li>
-          <li data-i18n="edu1_li7">Testing de aplicaciones (proyecto integrador)</li>
+      <div class="edu-col">
+        <h3 class="col-title" data-i18n="edu_degrees">Estudios</h3>
+        <ul class="degrees">
+          <li>
+            <h4 data-i18n="deg_uade">Ingeniería en Informática</h4>
+            <p class="deg-meta"><span>UADE</span> <span data-i18n="deg_uade_dates">Marzo 2022 – en curso</span></p>
+            <p data-i18n="deg_uade_desc">Programación orientada a objetos con Java, estructuras de datos, bases de datos y SQL, análisis de sistemas y testing de aplicaciones.</p>
+          </li>
+          <li>
+            <h4 data-i18n="deg_analyst">Analista en Informática</h4>
+            <p class="deg-meta"><span>UADE</span> <span data-i18n="deg_analyst_meta">Título obtenido</span></p>
+          </li>
+          <li>
+            <h4 data-i18n="deg_tech">Técnico Mecánico en Máquinas y Herramientas</h4>
+            <p class="deg-meta"><span data-i18n="deg_tech_school">Escuela Técnica N.° 23 “Casal Calviño”</span> <span>2006 – 2011</span></p>
+            <p data-i18n="deg_tech_desc">Control numérico (CNC), controladores programables (PLC), neumática y diseño técnico con AutoCAD.</p>
+          </li>
+        </ul>
+
+        <h3 class="col-title" data-i18n="langs_title">Idiomas</h3>
+        <ul class="langs">
+          <li><span data-i18n="lang_es">Español</span><span data-i18n="lang_native">Nativo</span></li>
+          <li><span data-i18n="lang_en">Inglés</span><span>B1</span></li>
+          <li><span data-i18n="lang_it">Italiano</span><span>A2</span></li>
         </ul>
       </div>
 
-      <div class="edu-card reveal">
-        <h4 data-i18n="edu2_title">Técnico Mecánico en Máquinas y Herramientas</h4>
-        <span class="tl-date" data-i18n="edu2_date">2006 – 2011</span>
-        <ul>
-          <li data-i18n="edu2_li1">Control numérico computarizado (CNC)</li>
-          <li data-i18n="edu2_li4">Controladores programables (PLC)</li>
-          <li data-i18n="edu2_li5">Diseño técnico con AutoCAD 2D y 3D</li>
+      <div class="edu-col">
+        <h3 class="col-title" data-i18n="certs_title">Certificaciones</h3>
+        <ul class="certs">
+          <li>
+            <div><span class="cert-name" data-i18n="cert_cyber">Introducción a la Ciberseguridad</span><span class="cert-meta" data-i18n="cert_cyber_meta">EducaciónIT, 18 horas, febrero 2025</span></div>
+            <a href="./Certificados/Certificado-Introducción-a-la-Ciberseguridad-EducaciónIT.pdf" target="_blank" rel="noopener noreferrer" data-i18n="cert_view">Ver certificado</a>
+          </li>
+          <li>
+            <div><span class="cert-name" data-i18n="cert_crime">Cibercrimen y Evidencia Digital</span><span class="cert-meta" data-i18n="cert_crime_meta">EducaciónIT, 14 horas, marzo 2025</span></div>
+            <a href="./Certificados/Certificado-Cibercrimen-y-Evidencia-Digital-EducaciónIT.pdf" target="_blank" rel="noopener noreferrer" data-i18n="cert_view">Ver certificado</a>
+          </li>
+          <li>
+            <div><span class="cert-name">Data Analytics</span><span class="cert-meta" data-i18n="cert_da_meta">CoderHouse, 46 horas, septiembre 2023</span></div>
+            <a href="./Certificados/Data Analytics - Coder House.png" target="_blank" rel="noopener noreferrer" data-i18n="cert_view">Ver certificado</a>
+          </li>
+          <li>
+            <div><span class="cert-name">Python</span><span class="cert-meta" data-i18n="cert_py_meta">CoderHouse, 52 horas, abril 2023</span></div>
+            <a href="./Certificados/Python - Coder House.png" target="_blank" rel="noopener noreferrer" data-i18n="cert_view">Ver certificado</a>
+          </li>
+          <li>
+            <div><span class="cert-name" data-i18n="cert_web">Desarrollo Web</span><span class="cert-meta" data-i18n="cert_web_meta">CoderHouse, 45 horas, abril 2023</span></div>
+            <a href="./Certificados/Desarrollo web - Coder House.png" target="_blank" rel="noopener noreferrer" data-i18n="cert_view">Ver certificado</a>
+          </li>
         </ul>
-      </div>
 
-      <div class="edu-card reveal">
-        <h4 data-i18n="cert_ch_title">Certificaciones | CoderHouse</h4>
-        <ul class="cert-list">
-          <li><span data-i18n="cert_webdev">Desarrollo Web</span><a href="./Certificados/Desarrollo web - Coder House.png" target="_blank" rel="noopener noreferrer" data-i18n="cert_view">Ver</a></li>
-          <li><span data-i18n="cert_python">Python</span><a href="./Certificados/Python - Coder House.png" target="_blank" rel="noopener noreferrer" data-i18n="cert_view">Ver</a></li>
-          <li><span data-i18n="cert_sql">SQL</span><a href="./Certificados/SQL - Coder House.png" target="_blank" rel="noopener noreferrer" data-i18n="cert_view">Ver</a></li>
-          <li><span data-i18n="cert_da">Data Analytics</span><a href="./Certificados/Data Analytics - Coder House.png" target="_blank" rel="noopener noreferrer" data-i18n="cert_view">Ver</a></li>
+        <h3 class="col-title" data-i18n="extra_title">Formación complementaria</h3>
+        <ul class="certs certs-extra">
+          <li><div><span class="cert-name" data-i18n="extra_genai">Productividad con IA Generativa</span><span class="cert-meta" data-i18n="extra_genai_meta">Microsoft y LinkedIn, 2025</span></div></li>
+          <li><div><span class="cert-name" data-i18n="extra_speaking">Oratoria</span><span class="cert-meta" data-i18n="extra_uba_meta">Universidad de Buenos Aires, 2014</span></div></li>
+          <li><div><span class="cert-name" data-i18n="extra_leadership">Liderazgo</span><span class="cert-meta" data-i18n="extra_uba_meta">Universidad de Buenos Aires, 2014</span></div></li>
         </ul>
-      </div>
-
-      <div class="edu-card reveal">
-        <h4 data-i18n="cert_sec_title">Ciberseguridad | Educación IT</h4>
-        <ul class="cert-list">
-          <li><span data-i18n="cert_sec_1">Introducción a la Ciberseguridad</span><a href="./Certificados/Certificado-Introducción-a-la-Ciberseguridad-EducaciónIT.pdf" target="_blank" rel="noopener noreferrer" data-i18n="cert_view">Ver</a></li>
-          <li><span data-i18n="cert_sec_2">Cibercrimen y Evidencia Digital</span><a href="./Certificados/Certificado-Cibercrimen-y-Evidencia-Digital-EducaciónIT.pdf" target="_blank" rel="noopener noreferrer" data-i18n="cert_view">Ver</a></li>
-        </ul>
+        <p class="certs-note" data-i18n="extra_note">Cursos sin certificado publicado en este sitio.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ===================== PROJECTS ===================== -->
-<section id="projects">
-  <div class="container">
-    <h2 class="section-head"><span class="big" data-i18n="projects_title">Proyectos</span></h2>
-
-    <div class="proj-filter" role="group" aria-label="Filtrar proyectos">
-      <span class="pf-cmd"><span class="t-prompt">$</span> ls <span class="flag">--type</span></span>
-      <button type="button" class="active" data-filter="all" aria-pressed="true"><span data-i18n="filter_all">todos</span><span class="pf-n"></span></button>
-      <button type="button" data-filter="web" aria-pressed="false"><span>web</span><span class="pf-n"></span></button>
-      <button type="button" data-filter="auto" aria-pressed="false"><span data-i18n="filter_auto">automatización</span><span class="pf-n"></span></button>
-      <button type="button" data-filter="data" aria-pressed="false"><span>data</span><span class="pf-n"></span></button>
-      <button type="button" data-filter="desktop" aria-pressed="false"><span data-i18n="filter_desktop">escritorio</span><span class="pf-n"></span></button>
+<!-- ========================= CONTACTO ========================= -->
+<section class="section contact" id="contact" aria-labelledby="contact-title">
+  <div class="wrap contact-inner">
+    <h2 id="contact-title" data-i18n="contact_title">Contacto</h2>
+    <p class="contact-loc" data-i18n="hero_location">Buenos Aires, Argentina</p>
+    <p class="contact-lede" data-i18n="contact_lede">Si tenés una propuesta o querés conversar sobre un proyecto, escribime.</p>
+    <div class="contact-mail">
+      <a class="mail-link" href="mailto:sergio.andol@gmail.com">sergio.andol@gmail.com</a>
+      <button type="button" class="copy-btn" data-copy="sergio.andol@gmail.com" data-i18n="copy_email">Copiar email</button>
     </div>
-
-    <div class="projects-grid">
-
-      <!-- 01 · NEXO SALUD (destacado: ocupa todo el ancho) -->
-      <article class="proj-card featured reveal" data-cat="web">
-        <div class="proj-top"><span class="proj-type web">Full-Stack</span><span class="proj-id">~/proj/01</span></div>
-        <button type="button" class="proj-media" data-gallery='[{"src":"./img/nexo-home.webp","t":"gal_nexo1_t","s":"gal_nexo1_s"},{"src":"./img/nexo-profesionales.webp","t":"gal_nexo2_t","s":"gal_nexo2_s"}]' aria-label="Ver capturas del proyecto NEXO Salud">
-          <img src="./img/nexo-home.webp" alt="NEXO Salud — página de inicio del sistema de turnos médicos" width="1440" height="900" loading="lazy" decoding="async" />
-          <span class="media-zoom">⤢ <span data-i18n="gallery_view">ver capturas</span></span>
-        </button>
-        <div class="proj-body">
-          <h3 data-i18n="proj_nexo_title">NEXO Salud</h3>
-          <p class="proj-solves"><span class="lbl">solves:</span> <span data-i18n="proj_nexo_desc">Sistema web de turnos médicos para el Proyecto Integrador de Testing de Aplicaciones (UADE). Desarrollé la aplicación completa y coordiné al equipo en la etapa de testing. Incluye registro e inicio de sesión, profesionales y especialidades, disponibilidad real, reserva y cancelación con reglas de negocio; evita turnos duplicados con transacciones Serializable y exclusion constraints de PostgreSQL, y se valida con tests unitarios y de integración.</span></p>
-          <div class="stack">
-            <span class="chip alt">Next.js</span><span class="chip alt">TypeScript</span><span class="chip alt">Tailwind</span><span class="chip alt">Prisma</span><span class="chip alt">PostgreSQL</span><span class="chip alt">JWT</span><span class="chip alt">Docker</span>
-          </div>
-          <div class="proj-actions">
-            <a class="btn-term" href="https://nexo-salud.vercel.app" target="_blank" rel="noopener noreferrer" data-i18n="btn_demo">Ver demo</a>
-            <a class="btn-term ghost" href="https://github.com/S-Andol/nexo-salud" target="_blank" rel="noopener noreferrer" data-i18n="btn_code">Ver código</a>
-          </div>
-        </div>
-      </article>
-
-      <!-- 02 · AGENTE LABORAL GEN -->
-      <article class="proj-card reveal" data-cat="auto">
-        <div class="proj-top"><span class="proj-type web">Web App</span><span class="proj-id">~/proj/02</span></div>
-        <button type="button" class="proj-media" data-gallery='[{"src":"./img/gen-main.webp","t":"gal_gen1_t","s":"gal_gen1_s"},{"src":"./img/gen-cv.webp","t":"gal_gen2_t","s":"gal_gen2_s"},{"src":"./img/gen-resultados.webp","t":"gal_gen3_t","s":"gal_gen3_s"}]' aria-label="Ver capturas del proyecto Agente Laboral Gen">
-          <img src="./img/gen-main.webp" alt="Agente Laboral Gen — pantalla principal de la app en Streamlit" width="1600" height="725" loading="lazy" decoding="async" />
-          <span class="media-zoom">⤢ <span data-i18n="gallery_view">ver capturas</span></span>
-        </button>
-        <div class="proj-body">
-          <h3 data-i18n="proj_gen_title">Agente Laboral Gen</h3>
-          <p class="proj-solves"><span class="lbl">solves:</span> <span data-i18n="proj_gen_desc">Aplicación local en Python y Streamlit que analiza un CV, detecta habilidades y categorías laborales, genera búsquedas sugeridas, consulta ofertas reales en Computrabajo y Bumeran, elimina duplicados, clasifica resultados y permite exportarlos a Excel.</span></p>
-          <div class="stack">
-            <span class="chip alt">Python</span><span class="chip alt">Streamlit</span><span class="chip alt">Pandas</span><span class="chip alt">BeautifulSoup</span><span class="chip alt">Requests</span><span class="chip alt">Playwright</span><span class="chip alt">OpenPyXL</span><span class="chip alt">pypdf</span><span class="chip alt">python-docx</span>
-          </div>
-          <div class="proj-actions">
-            <a class="btn-term" href="https://github.com/sergio-Andol/agente-laboral-gen" target="_blank" rel="noopener noreferrer" data-i18n="btn_code">Ver código</a>
-          </div>
-        </div>
-      </article>
-
-      <!-- 03 · METADATA TOOL -->
-      <article class="proj-card reveal" data-cat="desktop">
-        <div class="proj-top"><span class="proj-type desk">Desktop · v1.0.0</span><span class="proj-id">~/proj/03</span></div>
-        <img src="./img/metadata-tool.svg" alt="Metadata Tool — ilustración del análisis de metadatos de un archivo" width="640" height="360" loading="lazy" decoding="async" />
-        <div class="proj-body">
-          <h3 data-i18n="proj_meta_title">Metadata Tool</h3>
-          <p class="proj-solves"><span class="lbl">solves:</span> <span data-i18n="proj_meta_desc">Aplicación de escritorio para inspeccionar, comparar y sanear metadatos de archivos, con foco en imágenes y privacidad: detecta coordenadas GPS, calcula SHA-256 y pHash para encontrar duplicados exactos o imágenes visualmente similares, analiza carpetas completas y genera copias sin metadatos sin tocar el original.</span></p>
-          <div class="stack">
-            <span class="chip alt">Python</span><span class="chip alt">Tkinter</span><span class="chip alt">ExifTool</span><span class="chip alt">ImageHash</span><span class="chip alt">PyInstaller</span>
-          </div>
-          <div class="proj-actions">
-            <a class="btn-term" href="https://github.com/S-Andol/metadata-tool/releases/tag/v1.0.0" target="_blank" rel="noopener noreferrer" data-i18n="btn_download">Descargar (Windows)</a>
-            <a class="btn-term ghost" href="https://github.com/S-Andol/metadata-tool" target="_blank" rel="noopener noreferrer" data-i18n="btn_code">Ver código</a>
-          </div>
-        </div>
-      </article>
-
-      <!-- 04 · AGENTE BUSCADOR LABORAL -->
-      <article class="proj-card reveal" data-cat="auto">
-        <div class="proj-top"><span class="proj-type auto">Agent</span><span class="proj-id">~/proj/04</span></div>
-        <button type="button" class="proj-media" data-gallery='[{"src":"./img/agente-resumen.webp","t":"gal_resumen_t","s":"gal_resumen_s"},{"src":"./img/agente-todos.webp","t":"gal_todos_t","s":"gal_todos_s"}]' aria-label="Ver capturas del proyecto Agente Buscador Laboral">
-          <img src="./img/agente-resumen.webp" alt="Agente Buscador Laboral — hoja RESUMEN con veredictos POSTULAR / REVISAR / DESCARTAR por categoría" width="1600" height="674" loading="lazy" decoding="async" />
-          <span class="media-zoom">⤢ <span data-i18n="gallery_view">ver capturas</span></span>
-        </button>
-        <div class="proj-body">
-          <h3 data-i18n="proj_agent_title">Agente Buscador Laboral</h3>
-          <p class="proj-solves"><span class="lbl">solves:</span> <span data-i18n="proj_agent_desc">Agente en Python que busca ofertas laborales, filtra por criterios, evita repetidos con historial por URL, clasifica oportunidades (POSTULAR/REVISAR/DESCARTAR) y genera reportes Excel por mes. La decisión de postular es del usuario.</span></p>
-          <div class="stack">
-            <span class="chip alt">Python</span><span class="chip alt">pandas</span><span class="chip alt">Playwright</span><span class="chip alt">BeautifulSoup</span><span class="chip alt">openpyxl</span>
-          </div>
-          <div class="proj-actions">
-            <a class="btn-term" href="https://github.com/sergio-Andol/agente-buscador-laboral" target="_blank" rel="noopener noreferrer" data-i18n="btn_code">Ver código</a>
-          </div>
-        </div>
-      </article>
-
-      <!-- 05 · BASURALMAP -->
-      <article class="proj-card reveal" data-cat="web">
-        <div class="proj-top"><span class="proj-type web" data-i18n="type_prototype">Prototipo web</span><span class="proj-id">~/proj/05</span></div>
-        <img class="pos-left" src="./img/basural-panel.webp" alt="BasuralMap — panel municipal de gestión con indicadores" width="800" height="328" loading="lazy" decoding="async" />
-        <div class="proj-body">
-          <h3 data-i18n="proj_basural_title">BasuralMap</h3>
-          <p class="proj-solves"><span class="lbl">solves:</span> <span data-i18n="proj_basural_desc">Prototipo de monitoreo ambiental ciudadano para reportar y gestionar basurales a cielo abierto: mapa público, formulario de reporte geolocalizado, panel municipal con indicadores y gráficos, y comparación antes/después. Front-end con datos de demostración.</span></p>
-          <div class="stack">
-            <span class="chip alt">HTML</span><span class="chip alt">CSS</span><span class="chip alt">JavaScript</span><span class="chip alt">Leaflet</span><span class="chip alt">Chart.js</span><span class="chip alt">GSAP</span>
-          </div>
-          <div class="proj-actions">
-            <a class="btn-term" href="https://s-andol.github.io/BasuralMap/" target="_blank" rel="noopener noreferrer" data-i18n="btn_demo">Ver demo</a>
-            <a class="btn-term ghost" href="https://github.com/S-Andol/BasuralMap" target="_blank" rel="noopener noreferrer" data-i18n="btn_code">Ver código</a>
-          </div>
-        </div>
-      </article>
-
-      <!-- 06 · EL GRAN MOSQUITO -->
-      <article class="proj-card reveal" data-cat="web">
-        <div class="proj-top"><span class="proj-type auto" data-i18n="type_wip">Web · en desarrollo</span><span class="proj-id">~/proj/06</span></div>
-        <img src="./img/gran-mosquito.svg" alt="El Gran Mosquito — ilustración del sitio web de la parrilla" width="640" height="360" loading="lazy" decoding="async" />
-        <div class="proj-body">
-          <h3 data-i18n="proj_mosquito_title">El Gran Mosquito</h3>
-          <p class="proj-solves"><span class="lbl">solves:</span> <span data-i18n="proj_mosquito_desc">Proyecto personal: propuesta de sitio web para una parrilla de Almagro (CABA), con carta, horarios con estado abierto/cerrado en tiempo real, reseñas y un formulario de reserva que arma el mensaje y lo envía por WhatsApp. Contenido centralizado en un único archivo de datos para que sea fácil de mantener.</span></p>
-          <div class="stack">
-            <span class="chip alt">React</span><span class="chip alt">TypeScript</span><span class="chip alt">Vite</span><span class="chip alt">Tailwind</span><span class="chip alt">TanStack</span>
-          </div>
-          <div class="proj-actions">
-            <span class="btn-term disabled" aria-disabled="true" data-i18n="btn_wip">En desarrollo · repo privado</span>
-          </div>
-        </div>
-      </article>
-
-      <!-- 07 · DASHBOARD -->
-      <article class="proj-card reveal" data-cat="data">
-        <div class="proj-top"><span class="proj-type">Dashboard</span><span class="proj-id">~/proj/07</span></div>
-        <img src="./img/dashboard.webp" alt="Dashboard de órdenes de venta en Power BI" width="1280" height="721" loading="lazy" decoding="async" />
-        <div class="proj-body">
-          <h3 data-i18n="proj1_title">Dashboard de Órdenes de Venta</h3>
-          <p class="proj-solves"><span class="lbl">solves:</span> <span data-i18n="proj1_desc">Seguimiento de órdenes, clientes y métodos de envío con KPIs y modelado de datos.</span></p>
-          <div class="stack">
-            <span class="chip">Power BI</span><span class="chip">SQL</span><span class="chip" data-i18n="chip_modeling">Modelado</span>
-          </div>
-          <div class="proj-actions">
-            <a class="btn-term" href="https://github.com/sergio-Andol/Data-Analytics-Project" target="_blank" rel="noopener noreferrer" data-i18n="proj1_btn">Ver en GitHub</a>
-          </div>
-        </div>
-      </article>
-
-      <!-- 08 · INSTAGRAM → WHATSAPP -->
-      <article class="proj-card reveal" data-cat="auto">
-        <div class="proj-top"><span class="proj-type auto">Automation</span><span class="proj-id">~/proj/08</span></div>
-        <img class="pos-top" src="./img/instagram-whatsapp.webp" alt="Automatización de Instagram a WhatsApp" width="1024" height="1536" loading="lazy" decoding="async" />
-        <div class="proj-body">
-          <h3 data-i18n="proj_auto_title">Automatización Instagram → WhatsApp</h3>
-          <p class="proj-solves"><span class="lbl">solves:</span> <span data-i18n="proj_auto_desc">Responde comentarios en Instagram y deriva consultas a WhatsApp, agilizando el primer contacto.</span></p>
-          <div class="stack">
-            <span class="chip alt">ManyChat</span><span class="chip alt">Instagram API</span><span class="chip alt">No-Code</span>
-          </div>
-          <div class="proj-actions">
-            <a class="btn-term" href="https://docs.google.com/document/d/18VgB-cTHXMP8T9hL74V7rQLQ9lwM5jnn9aUUElCrtIU/edit?usp=sharing" target="_blank" rel="noopener noreferrer" data-i18n="proj_auto_btn">Ver documentación</a>
-          </div>
-        </div>
-      </article>
-
-      <!-- 09 · TERAPIA ANIMAL -->
-      <article class="proj-card reveal" data-cat="web">
-        <div class="proj-top"><span class="proj-type web">Web</span><span class="proj-id">~/proj/09</span></div>
-        <img class="pos-top" src="./img/terapia-animal.webp" alt="Sitio web Terapia Animal" width="1280" height="900" loading="lazy" decoding="async" />
-        <div class="proj-body">
-          <h3 data-i18n="proj2_title">Terapia Animal</h3>
-          <p class="proj-solves"><span class="lbl">solves:</span> <span data-i18n="proj2_desc">Sitio institucional de servicios con foco en experiencia de usuario y navegación simple.</span></p>
-          <div class="stack">
-            <span class="chip alt">HTML</span><span class="chip alt">CSS</span><span class="chip alt">UX/UI</span>
-          </div>
-          <div class="proj-actions">
-            <a class="btn-term" href="https://s-andol.github.io/Terapia-Animal/" target="_blank" rel="noopener noreferrer" data-i18n="proj2_btn">Ver Página</a>
-          </div>
-        </div>
-      </article>
-
-      <!-- 10 · EUREKA -->
-      <article class="proj-card reveal" data-cat="web">
-        <div class="proj-top"><span class="proj-type web">Web</span><span class="proj-id">~/proj/10</span></div>
-        <img class="pos-top" src="./img/eureka.webp" alt="Sitio web Eureka" width="1280" height="657" loading="lazy" decoding="async" />
-        <div class="proj-body">
-          <h3 data-i18n="proj3_title">Diseño Web Eureka</h3>
-          <p class="proj-solves"><span class="lbl">solves:</span> <span data-i18n="proj3_desc">Plataforma educativa responsive con navegación por secciones para cualquier dispositivo.</span></p>
-          <div class="stack">
-            <span class="chip alt">HTML</span><span class="chip alt">CSS</span><span class="chip alt">Responsive</span>
-          </div>
-          <div class="proj-actions">
-            <a class="btn-term" href="https://sergio-andol.github.io/TPO-Eureka/" target="_blank" rel="noopener noreferrer" data-i18n="proj3_btn">Ver Página</a>
-          </div>
-        </div>
-      </article>
-
-    </div>
-  </div>
-</section>
-
-<!-- ===================== CONTACT ===================== -->
-<section id="contact">
-  <div class="container">
-    <h2 class="section-head"><span class="big" data-i18n="contact_title">Contacto</span></h2>
-
-    <div class="window contact-term">
-      <div class="win-bar">
-        <span class="dot"></span><span class="dot"></span><span class="dot"></span>
-        <span class="win-title">connect.sh</span>
-      </div>
-      <div class="win-body">
-        <div class="c-row">
-          <span class="c-cmd"><span class="t-prompt">$</span> connect <span class="flag">--email</span></span>
-          <a href="mailto:sergio.andol@gmail.com">
-            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
-            sergio.andol@gmail.com
-          </a>
-          <button type="button" class="copy-btn" data-copy="sergio.andol@gmail.com" aria-label="Copiar email">[copy]</button>
-        </div>
-
-        <div class="c-row">
-          <span class="c-cmd"><span class="t-prompt">$</span> connect <span class="flag">--linkedin</span></span>
-          <a href="https://linkedin.com/in/sergio-andolcetti" target="_blank" rel="noopener noreferrer">
-            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-            in/sergio-andolcetti
-          </a>
-          <button type="button" class="copy-btn" data-copy="https://linkedin.com/in/sergio-andolcetti" aria-label="Copiar LinkedIn">[copy]</button>
-        </div>
-
-        <div class="c-row">
-          <span class="c-cmd"><span class="t-prompt">$</span> connect <span class="flag">--github</span></span>
-          <a href="https://github.com/S-Andol" target="_blank" rel="noopener noreferrer">
-            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-            github.com/S-Andol
-          </a>
-          <a class="c-alt" href="https://github.com/sergio-Andol" target="_blank" rel="noopener noreferrer">+ sergio-Andol</a>
-          <button type="button" class="copy-btn" data-copy="https://github.com/S-Andol" aria-label="Copiar GitHub">[copy]</button>
-        </div>
-      </div>
-    </div>
+    <ul class="contact-links">
+      <li><a href="https://linkedin.com/in/sergio-andolcetti" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+      <li><a href="https://github.com/S-Andol" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+      <li><a class="cv-link" href="./cv-es.pdf" download="CV_Sergio_Andolcetti_ES.pdf" data-i18n="hero_cta_cv">Descargar CV</a></li>
+    </ul>
   </div>
 </section>
 
 </main>
 
-<footer>
-  <p><span class="neon">&gt;</span> &copy; 2026 Sergio Nicolás Andolcetti · <span data-i18n="footer_rights">Todos los derechos reservados.</span></p>
-  <p class="foot-src"><a href="https://github.com/S-Andol/Portfolio" target="_blank" rel="noopener noreferrer" data-i18n="footer_source">código fuente de este sitio</a></p>
+<footer class="site-foot">
+  <div class="wrap foot-row">
+    <p><span class="brand-mark" aria-hidden="true">&gt;_</span> © 2026 Sergio Andolcetti</p>
+    <p><a href="https://github.com/S-Andol/Portfolio" target="_blank" rel="noopener noreferrer" data-i18n="footer_source">Código fuente de este sitio</a></p>
+  </div>
 </footer>
 
-<div id="toast" class="toast" role="status" aria-live="polite">Copiado ✓</div>
-<button id="toTop" class="to-top" aria-label="Volver arriba">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<!-- Lightbox / galería -->
-<div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Capturas del proyecto" aria-hidden="true">
-  <button class="lb-close" aria-label="Cerrar">✕</button>
+<dialog class="lightbox" id="lightbox" data-i18n-aria="lightbox_label" aria-label="Capturas del proyecto">
+  <form method="dialog" class="lb-bar">
+    <button class="lb-close" type="submit" data-i18n-aria="close" aria-label="Cerrar">
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+  </form>
   <div class="lb-content"></div>
-</div>
+</dialog>
 
-<script src="./js/matrix.js?v=16"></script>
-<script src="./js/main.js?v=16"></script>
-<script src="./js/reveal.js?v=16"></script>
-<script src="./js/i18n.js?v=16"></script>
-
+<script src="./js/i18n.js?v=24" defer></script>
+<script src="./js/main.js?v=23" defer></script>
 </body>
 </html>

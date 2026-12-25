@@ -1,0 +1,27 @@
+# Archivos que NO se publican en el servidor.
+# La carpeta pública se genera con:  git archive <rama> | tar -x -C <destino>
+# (ver DEPLOY.md). Todo lo marcado con export-ignore queda fuera de ese paquete.
+
+.gitattributes            export-ignore
+.gitignore                export-ignore
+README.md                 export-ignore
+DEPLOY.md                 export-ignore
+tests/                    export-ignore
+scripts/                  export-ignore
+
+# Se conserva en el repositorio pero no se publica:
+# certificado pendiente de verificar contra el original
+"Certificados/SQL - Coder House.png"  export-ignore
+# foto original sin optimizar (la página usa img/profile.webp)
+img/profile.jpg           export-ignore
+
+# Finales de línea coherentes entre Windows y el servidor Linux
+* text=auto eol=lf
+*.pdf  binary
+*.png  binary
+*.jpg  binary
+*.webp binary
+
+# Despliegue y documentación interna
+deploy/                   export-ignore
+docs/                     export-ignore
