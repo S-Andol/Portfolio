@@ -3,7 +3,8 @@
 // index.html (tecnologías, niveles de competencias, idiomas).
 //
 // Uso:  node scripts/cv/build-cv.mjs [carpeta-de-salida]
-// Requiere Chrome o Edge instalado. Los PDF públicos NO llevan teléfono.
+// Requiere Chrome o Edge instalado.
+// Los teléfonos van solo en los PDF descargables, nunca en la página web.
 
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from "node:fs";
 import { execFileSync } from "node:child_process";
@@ -69,6 +70,15 @@ const L = {
   en: { profile: "Profile", projects_more: "Full case studies and more projects at", doc_title: "Resume · Sergio Nicolás Andolcetti" },
   it: { profile: "Profilo", projects_more: "Dettagli di ogni progetto e altri lavori su", doc_title: "CV · Sergio Nicolás Andolcetti" }
 };
+
+// Teléfonos por idioma: ES Argentina, EN Argentina e Italia, IT Italia
+const PHONES = {
+  ar: { label: { es: "Argentina", en: "Argentina", it: "Argentina" }, text: "+54 11 6659-5956", tel: "+541166595956" },
+  // Desde el exterior, a un celular argentino se marca con 9 después del +54
+  arIntl: { label: { es: "Argentina", en: "Argentina", it: "Argentina" }, text: "+54 9 11 6659-5956", tel: "+5491166595956" },
+  itl: { label: { es: "Italia", en: "Italy", it: "Italia" }, text: "+39 351 746 1546", tel: "+393517461546" }
+};
+const PHONES_BY_LANG = { es: ["ar"], en: ["arIntl", "itl"], it: ["itl"] };
 
 const PROJECTS = [
   { id: "case-iris", name: "IRIS", kind: "kind_docplatform", status: "iris_status", summary: "iris_summary" },
@@ -187,6 +197,11 @@ function cvHtml(lang) {
   </div>
   <ul class="contact">
     <li>${esc(t.hero_location)}</li>
+    ${PHONES_BY_LANG[lang].map((k) => {
+      const ph = PHONES[k];
+      const tag = PHONES_BY_LANG[lang].length > 1 ? ` <span class="meta">(${esc(ph.label[lang])})</span>` : "";
+      return `<li><a href="tel:${ph.tel}">${esc(ph.text)}</a>${tag}</li>`;
+    }).join("\n    ")}
     <li><a href="mailto:sergio.andol@gmail.com">sergio.andol@gmail.com</a></li>
     <li><span class="mark">&gt;_</span> <a href="https://andol.dev">andol.dev</a></li>
     <li><a href="https://linkedin.com/in/sergio-andolcetti">linkedin.com/in/sergio-andolcetti</a></li>
