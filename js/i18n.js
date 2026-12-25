@@ -907,9 +907,9 @@
   };
 
   const CV = {
-    es: { href: "./cv-es.pdf?v=2", name: "CV_Sergio_Andolcetti_ES.pdf" },
-    en: { href: "./cv-en.pdf?v=2", name: "CV_Sergio_Andolcetti_EN.pdf" },
-    it: { href: "./cv-it.pdf?v=2", name: "CV_Sergio_Andolcetti_IT.pdf" }
+    es: { href: "./cv-es.pdf?v=3", name: "CV_Sergio_Andolcetti_ES.pdf" },
+    en: { href: "./cv-en.pdf?v=3", name: "CV_Sergio_Andolcetti_EN.pdf" },
+    it: { href: "./cv-it.pdf?v=3", name: "CV_Sergio_Andolcetti_IT.pdf" }
   };
 
   const STORE_KEY = "andol.lang";
