@@ -275,6 +275,8 @@ button { font: inherit; color: inherit; }
 .bar-study { background: var(--cyan); }
 .bar-dev { background: var(--green); }
 .bar-venture { background: var(--amber); }
+.bar-freelance { background: var(--amber); }
+.bar-workshop { background: var(--slate); }
 .bar.open {
   /* la punta de flecha queda dentro del rango del gráfico */
   width: calc((var(--to) - var(--from)) / var(--g-span) * 100% - 8px);
@@ -310,6 +312,8 @@ button { font: inherit; color: inherit; }
 .gantt .lane:nth-child(3) .bar { transition-delay: 0.24s; }
 .gantt .lane:nth-child(4) .bar { transition-delay: 0.36s; }
 .gantt .lane:nth-child(5) .bar { transition-delay: 0.48s; }
+.gantt .lane:nth-child(6) .bar { transition-delay: 0.6s; }
+.gantt .lane:nth-child(7) .bar { transition-delay: 0.72s; }
 
 /* -------------------------------------------------------------- projects */
 
