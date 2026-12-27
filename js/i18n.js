@@ -34,7 +34,7 @@
       hero_location: "Buenos Aires, Argentina",
 
       path_title: "Trayectoria",
-      path_intro: "Empecé en la industria, en producción, almacén y programación de la producción. Entre 2018 y 2019 tuve un emprendimiento propio de cartelería en madera, y después pasé seis años en Supply Chain en Galileo Technologies, donde terminé como Master Planner, planificando demanda y abastecimiento y automatizando reportes. Hoy, como Analista en Informática y estudiante de Ingeniería en Informática en UADE, me dedico al desarrollo de software, la IA aplicada y la automatización de procesos.",
+      path_intro: "Empecé en la industria, en producción, almacén y programación de la producción. Entre 2018 y 2019 tuve un emprendimiento propio de cartelería en madera, y después pasé seis años en Supply Chain en Galileo Technologies, donde terminé como Master Planner, planificando demanda y abastecimiento y automatizando reportes. Desde 2026, como Analista en Informática y estudiante de Ingeniería en Informática en UADE, trabajo como profesional independiente en desarrollo de software, IA aplicada, automatización y análisis de datos, y colaboro como técnico mecánico en un taller.",
       lane_industry: "Industria: producción y almacén",
       lane_scm: "Supply Chain en Galileo Technologies",
       seg_scm_lead: "Responsable",
@@ -43,6 +43,12 @@
       lane_since_2022: "2022 – hoy",
       lane_projects: "Proyectos de software propios",
       lane_since_2023: "2023 – hoy",
+
+      lane_freelance: "Freelance: tecnología y e-commerce",
+
+      lane_workshop: "Taller mecánico",
+
+      lane_since_2026: "2026 – hoy",
 
       projects_title: "Proyectos",
       projects_intro: "Proyectos propios y colaborativos orientados a resolver problemas reales mediante tecnología, desarrollo de software, datos y automatización.",
@@ -129,6 +135,34 @@
       other_eureka: "Plataforma educativa responsive, desarrollada como proyecto final de Diseño Web en UADE.",
 
       exp_title: "Experiencia",
+
+      org_freelance: "Profesional independiente",
+
+      org_freelance_meta: "Freelance, desde 2026",
+
+      role_freelance: "Freelance, tecnología y e-commerce",
+
+      date_freelance: "Enero 2026 – actualidad",
+
+      fl_1: "Ejecución de proyectos freelance: gestión de requerimientos, planificación, cumplimiento de entregas y resolución de problemas.",
+
+      fl_2: "Desarrollo de software, automatización, análisis de datos e inteligencia artificial, en proyectos propios y en proyectos freelance para clientes.",
+
+      fl_3: "Gestión integral de ventas online en Mercado Libre: publicaciones, atención comercial, stock, costos, comisiones y logística.",
+
+      fl_4: "Administración de mi cartera personal de inversiones, con análisis técnico y fundamental y gestión del riesgo (inversión propia, sin asesoramiento a terceros).",
+
+      org_workshop: "Taller mecánico",
+
+      org_workshop_meta: "Desde 2026",
+
+      role_workshop: "Técnico Mecánico / Asistente de taller",
+
+      date_workshop: "Junio 2026 – actualidad",
+
+      ws_1: "Asistencia técnica en tareas mecánicas.",
+
+      ws_2: "Aplicación de mi formación como Técnico Mecánico en Máquinas y Herramientas.",
       org_galileo_meta: "Supply Chain, de 2019 a 2025",
       date_mp: "Febrero 2024 – diciembre 2025",
       mp_1: "Planificación de demanda y abastecimiento para asegurar la disponibilidad de materiales y reducir el riesgo de quiebres de stock.",
@@ -333,7 +367,7 @@
       hero_location: "Buenos Aires, Argentina",
 
       path_title: "Career path",
-      path_intro: "I started in manufacturing, working in production, warehousing and production scheduling. Between 2018 and 2019 I ran my own custom wooden signage business, and then spent six years in Supply Chain at Galileo Technologies, where I ended up as Master Planner, handling demand and supply planning and automating reports. Today, as an IT Analyst and Computer Engineering student at UADE, I focus on software development, applied AI and process automation.",
+      path_intro: "I started in manufacturing, working in production, warehousing and production scheduling. Between 2018 and 2019 I ran my own custom wooden signage business, and then spent six years in Supply Chain at Galileo Technologies, where I ended up as Master Planner, handling demand and supply planning and automating reports. Since 2026, as an IT Analyst and Computer Engineering student at UADE, I have been working as a freelancer in software development, applied AI, automation and data analysis, and I work as a mechanical technician in a workshop.",
       lane_industry: "Manufacturing: production and warehouse",
       lane_scm: "Supply Chain at Galileo Technologies",
       seg_scm_lead: "Lead",
@@ -342,6 +376,12 @@
       lane_since_2022: "2022 – today",
       lane_projects: "Personal software projects",
       lane_since_2023: "2023 – today",
+
+      lane_freelance: "Freelance: technology and e-commerce",
+
+      lane_workshop: "Mechanical workshop",
+
+      lane_since_2026: "2026 – today",
 
       projects_title: "Projects",
       projects_intro: "Personal and collaborative projects that tackle real problems through technology, software development, data and automation.",
@@ -428,6 +468,34 @@
       other_eureka: "Responsive educational platform, built as the final project of the Web Design course at UADE.",
 
       exp_title: "Experience",
+
+      org_freelance: "Self-employed professional",
+
+      org_freelance_meta: "Freelance, since 2026",
+
+      role_freelance: "Freelance, technology and e-commerce",
+
+      date_freelance: "January 2026 – present",
+
+      fl_1: "Delivery of freelance projects: requirements management, planning, meeting deadlines and problem solving.",
+
+      fl_2: "Software development, automation, data analysis and artificial intelligence, in personal projects and in freelance projects for clients.",
+
+      fl_3: "End-to-end management of online sales on Mercado Libre: listings, customer service, stock, costs, fees and logistics.",
+
+      fl_4: "Management of my personal investment portfolio, with technical and fundamental analysis and risk management (own investments only, no advice to third parties).",
+
+      org_workshop: "Mechanical workshop",
+
+      org_workshop_meta: "Since 2026",
+
+      role_workshop: "Mechanical Technician / Workshop Assistant",
+
+      date_workshop: "June 2026 – present",
+
+      ws_1: "Technical assistance with mechanical work.",
+
+      ws_2: "Applying my training as a Mechanical Technician in Machine Tools.",
       org_galileo_meta: "Supply Chain, 2019 to 2025",
       date_mp: "February 2024 – December 2025",
       mp_1: "Demand and supply planning to ensure material availability and reduce the risk of stockouts.",
@@ -632,7 +700,7 @@
       hero_location: "Buenos Aires, Argentina",
 
       path_title: "Percorso",
-      path_intro: "Ho iniziato nell'industria, tra produzione, magazzino e programmazione della produzione. Tra il 2018 e il 2019 ho avuto un'attività in proprio di insegne personalizzate in legno, poi ho passato sei anni nella Supply Chain di Galileo Technologies, dove sono arrivato al ruolo di Master Planner, pianificando domanda e approvvigionamento e automatizzando i report. Oggi, come Analista informatico e studente di Ingegneria Informatica alla UADE, mi dedico allo sviluppo software, all'IA applicata e all'automazione dei processi.",
+      path_intro: "Ho iniziato nell'industria, tra produzione, magazzino e programmazione della produzione. Tra il 2018 e il 2019 ho avuto un'attività in proprio di insegne personalizzate in legno, poi ho passato sei anni nella Supply Chain di Galileo Technologies, dove sono arrivato al ruolo di Master Planner, pianificando domanda e approvvigionamento e automatizzando i report. Dal 2026, come Analista informatico e studente di Ingegneria Informatica alla UADE, lavoro come libero professionista nello sviluppo software, nell'IA applicata, nell'automazione e nell'analisi dei dati, e collaboro come tecnico meccanico in un'officina.",
       lane_industry: "Industria: produzione e magazzino",
       lane_scm: "Supply Chain in Galileo Technologies",
       seg_scm_lead: "Responsabile",
@@ -641,6 +709,12 @@
       lane_since_2022: "2022 – oggi",
       lane_projects: "Progetti software personali",
       lane_since_2023: "2023 – oggi",
+
+      lane_freelance: "Freelance: tecnologia ed e-commerce",
+
+      lane_workshop: "Officina meccanica",
+
+      lane_since_2026: "2026 – oggi",
 
       projects_title: "Progetti",
       projects_intro: "Progetti personali e collaborativi orientati a risolvere problemi reali attraverso la tecnologia, lo sviluppo software, i dati e l'automazione.",
@@ -727,6 +801,34 @@
       other_eureka: "Piattaforma educativa responsive, realizzata come progetto finale del corso di Web Design alla UADE.",
 
       exp_title: "Esperienza",
+
+      org_freelance: "Libero professionista",
+
+      org_freelance_meta: "Freelance, dal 2026",
+
+      role_freelance: "Freelance, tecnologia ed e-commerce",
+
+      date_freelance: "Gennaio 2026 – oggi",
+
+      fl_1: "Realizzazione di progetti freelance: gestione dei requisiti, pianificazione, rispetto delle consegne e risoluzione dei problemi.",
+
+      fl_2: "Sviluppo software, automazione, analisi dei dati e intelligenza artificiale, in progetti personali e in progetti freelance per clienti.",
+
+      fl_3: "Gestione completa delle vendite online su Mercado Libre: inserzioni, assistenza commerciale, stock, costi, commissioni e logistica.",
+
+      fl_4: "Gestione del mio portafoglio personale di investimenti, con analisi tecnica e fondamentale e gestione del rischio (solo investimenti propri, nessuna consulenza a terzi).",
+
+      org_workshop: "Officina meccanica",
+
+      org_workshop_meta: "Dal 2026",
+
+      role_workshop: "Tecnico Meccanico / Assistente d'officina",
+
+      date_workshop: "Giugno 2026 – oggi",
+
+      ws_1: "Assistenza tecnica nei lavori meccanici.",
+
+      ws_2: "Applicazione della mia formazione come Tecnico Meccanico in Macchine Utensili.",
       org_galileo_meta: "Supply Chain, dal 2019 al 2025",
       date_mp: "Febbraio 2024 – dicembre 2025",
       mp_1: "Pianificazione della domanda e dell'approvvigionamento per garantire la disponibilità dei materiali e ridurre il rischio di rotture di stock.",
@@ -907,9 +1009,9 @@
   };
 
   const CV = {
-    es: { href: "./cv-es.pdf?v=3", name: "CV_Sergio_Andolcetti_ES.pdf" },
-    en: { href: "./cv-en.pdf?v=3", name: "CV_Sergio_Andolcetti_EN.pdf" },
-    it: { href: "./cv-it.pdf?v=3", name: "CV_Sergio_Andolcetti_IT.pdf" }
+    es: { href: "./cv-es.pdf?v=4", name: "CV_Sergio_Andolcetti_ES.pdf" },
+    en: { href: "./cv-en.pdf?v=4", name: "CV_Sergio_Andolcetti_EN.pdf" },
+    it: { href: "./cv-it.pdf?v=4", name: "CV_Sergio_Andolcetti_IT.pdf" }
   };
 
   const STORE_KEY = "andol.lang";

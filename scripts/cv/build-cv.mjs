@@ -105,11 +105,11 @@ function fontFaces() {
 }
 
 const CSS = `
-@page { size: A4; margin: 14mm 15mm 14mm 15mm; }
+@page { size: A4; margin: 11mm 15mm 10mm 15mm; }
 @media screen { body { width: 180mm; margin: 0 auto; padding: 6mm 0; } }
 * { box-sizing: border-box; }
 html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-body { margin: 0; font-family: "Plex", sans-serif; font-size: 9.3pt; line-height: 1.38; color: #17211f;
+body { margin: 0; font-family: "Plex", sans-serif; font-size: 9.1pt; line-height: 1.32; color: #17211f;
   font-variant-ligatures: none; font-feature-settings: "liga" 0, "clig" 0; }
 a { color: inherit; text-decoration: none; }
 header.top { display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 4mm;
@@ -119,12 +119,12 @@ h1 { font-family: "Plex Cond"; font-weight: 700; font-size: 23pt; line-height: 1
 .contact { margin: 0; padding: 0; list-style: none; text-align: right; font-size: 8.6pt; line-height: 1.5; color: #3b4a4d; }
 .contact a { color: #17211f; }
 .mark { font-family: "Plex Mono"; color: #23705f; }
-section { margin-top: 4mm; }
+section { margin-top: 3.6mm; }
 h2 { font-family: "Plex Cond"; font-weight: 600; font-size: 11.5pt; margin: 0 0 1.8mm; padding-bottom: 0.9mm;
   border-bottom: 0.6pt solid #b9c6c3; color: #17211f; break-after: avoid; }
 p { margin: 0; }
 .lede + .lede { margin-top: 1.4mm; }
-.org { margin-top: 2.6mm; break-inside: avoid; }
+.org { margin-top: 2.3mm; break-inside: avoid; }
 .org:first-of-type { margin-top: 0; }
 .org-head { display: flex; justify-content: space-between; align-items: baseline; gap: 4mm; }
 h3 { font-family: "Plex Cond"; font-weight: 700; font-size: 10.5pt; margin: 0; }
@@ -163,6 +163,10 @@ function cvHtml(lang) {
   const l = L[lang];
   const role = (title, dates, keys) => `
     <div class="role"><div class="role-head"><h4>${esc(title)}</h4><span class="dates">${esc(dates)}</span></div>
+    <ul class="items">${keys.map((k) => `<li>${esc(t[k])}</li>`).join("")}</ul></div>`;
+  // Organización y puesto en una sola línea (experiencias con un único puesto)
+  const compact = (org, title, dates, keys) => `
+    <div class="org"><div class="org-head"><h3>${esc(org)} <span class="meta">· ${esc(title)}</span></h3><span class="dates">${esc(dates)}</span></div>
     <ul class="items">${keys.map((k) => `<li>${esc(t[k])}</li>`).join("")}</ul></div>`;
 
   const projects = PROJECTS.map((p) => `
@@ -217,6 +221,8 @@ function cvHtml(lang) {
 
 <section>
   <h2>${esc(t.exp_title)}</h2>
+  ${compact(t.org_freelance, t.role_freelance, t.date_freelance, ["fl_1", "fl_2", "fl_3", "fl_4"])}
+  ${compact(t.org_workshop, t.role_workshop, t.date_workshop, ["ws_1", "ws_2"])}
   <div class="org">
     <div class="org-head"><h3>Galileo Technologies S.A.</h3><span class="meta">${esc(t.org_galileo_meta)}</span></div>
     ${role("Master Planner", t.date_mp, ["mp_1", "mp_2", "mp_3", "mp_4"])}
@@ -262,12 +268,12 @@ function cvHtml(lang) {
       <p class="entry"><b>${esc(t.deg_tech)}</b> <span class="meta">· ${esc(t.deg_tech_school)} · ${esc(techYears)}</span></p>
       <h3 style="margin-top:3mm">${esc(t.langs_title)}</h3>
       <p>${languages(lang).map(esc).join(" · ")}</p>
+      <h3 style="margin-top:3mm">${esc(t.extra_title)}</h3>
+      ${extra.map(entry).join("")}
     </div>
     <div>
       <h3>${esc(t.certs_title)}</h3>
       ${certs.map(entry).join("")}
-      <h3 style="margin-top:3mm">${esc(t.extra_title)}</h3>
-      ${extra.map(entry).join("")}
     </div>
   </div>
 </section>

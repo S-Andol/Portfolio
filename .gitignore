@@ -12,3 +12,6 @@ Desktop.ini
 
 # Informes privados (hallazgos de seguridad, CV con teléfono): nunca al repo público
 informes/
+
+# Kit privado de despliegue (Nginx): solo local, nunca al repo público
+deploy/
